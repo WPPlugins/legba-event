@@ -1,0 +1,3462 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Legba Event 0.7.0\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: legba-event\n"
+
+msgid ""
+"Legba Event is installed twice (free and Pro). Deactivate one of the two "
+"copies."
+msgstr ""
+"Legba Event est installé deux fois (gratuit et Pro). Désactivez l’une des "
+"deux copies."
+
+msgid "Confirmed"
+msgstr "Confirmée"
+
+msgid "Waitlist"
+msgstr "Liste d'attente"
+
+msgid "Awaiting payment"
+msgstr "En attente de paiement"
+
+msgid "Cancelled"
+msgstr "Annulé"
+
+msgid "Paid"
+msgstr "Payé"
+
+msgid "Unpaid"
+msgstr "Non payé"
+
+msgid "Expired"
+msgstr "Expiré"
+
+msgid "Registrations"
+msgstr "Inscriptions"
+
+msgid "Create an event first."
+msgstr "Créez d'abord un événement."
+
+msgid "Event"
+msgstr "Événement"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "All dates"
+msgstr "Toutes les dates"
+
+msgid "Show"
+msgstr "Afficher"
+
+msgid "Export CSV"
+msgstr "Exporter en CSV"
+
+msgid "Confirmed: %1$d / %2$s — Waitlist: %3$d"
+msgstr "Confirmées : %1$d / %2$s — Liste d'attente : %3$d"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Email"
+msgstr "Courriel"
+
+msgid "Phone"
+msgstr "Téléphone"
+
+msgid "People"
+msgstr "Personnes"
+
+msgid "Status"
+msgstr "Statut"
+
+msgid "Payment"
+msgstr "Paiement"
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Registered on"
+msgstr "Inscrit le"
+
+msgid "No registrations yet."
+msgstr "Aucune inscription pour le moment."
+
+msgid "Comments"
+msgstr "Commentaires"
+
+msgid "Reminders: %s d"
+msgstr "Rappels : %s j"
+
+msgid "Checked in %s"
+msgstr "Arrivé·e à %s"
+
+msgid "Mark as paid"
+msgstr "Marquer payé"
+
+msgid "Copy payment link"
+msgstr "Copier le lien de paiement"
+
+msgid "Cancel this registration?"
+msgstr "Annuler cette inscription ?"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Choose a date to send a reminder."
+msgstr "Choisissez une date pour envoyer un rappel."
+
+msgid "Email a reminder now to every confirmed registrant of this date?"
+msgstr ""
+"Envoyer maintenant un rappel par courriel à toutes les personnes confirmées "
+"pour cette date ?"
+
+msgid "Send a reminder now"
+msgstr "Envoyer un rappel maintenant"
+
+msgid "This date has already started: no reminder was sent."
+msgstr "Cette date est déjà commencée : aucun rappel n'a été envoyé."
+
+msgid "Nobody is confirmed for this date yet: no reminder was sent."
+msgstr ""
+"Personne n'est encore confirmé pour cette date : aucun rappel n'a été "
+"envoyé."
+
+msgid ""
+"Only %1$d of %2$d reminders could be sent. The site could not send the other"
+" emails: check its email setup (an SMTP plugin is recommended)."
+msgstr ""
+"Seulement %1$d rappel(s) sur %2$d ont pu être envoyés. Le site n'a pas pu "
+"envoyer les autres courriels : vérifiez sa configuration d'envoi (une "
+"extension SMTP est recommandée)."
+
+msgid ""
+"Payment recorded. The registration is confirmed and the person was notified."
+msgstr ""
+"Paiement enregistré. L’inscription est confirmée et la personne a été "
+"avisée."
+
+msgid "Registration cancelled."
+msgstr "Inscription annulée."
+
+msgid "You are not allowed to do this."
+msgstr "Vous n'avez pas l'autorisation de faire ceci."
+
+msgid "Link copied"
+msgstr "Lien copié"
+
+msgid "Address not found. Check the spelling or enter the coordinates."
+msgstr ""
+"Adresse introuvable. Vérifiez l'orthographe ou saisissez les coordonnées."
+
+msgid "Coordinates found. Drag the marker to adjust."
+msgstr "Coordonnées trouvées. Déplacez le repère pour ajuster."
+
+msgid "Copied!"
+msgstr "Copié !"
+
+msgid "Month"
+msgstr "Mois"
+
+msgid "Tiles"
+msgstr "Tuiles"
+
+msgid "Schedule"
+msgstr "Horaire"
+
+msgid "Upcoming list"
+msgstr "Liste à venir"
+
+msgid "Happening now"
+msgstr "En cours"
+
+msgid "In a sliding panel (accordion)"
+msgstr "Dans un panneau déroulant (accordéon)"
+
+msgid "In a pop-up window (lightbox)"
+msgstr "Dans une fenêtre surgissante (lightbox)"
+
+msgid "On the event page"
+msgstr "Sur la page de l'événement"
+
+msgid "Postponed"
+msgstr "Reporté"
+
+msgid "Rescheduled"
+msgstr "Nouvelle date"
+
+msgid "Moved online"
+msgstr "Déplacé en ligne"
+
+msgid "Previous"
+msgstr "Précédent"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "Today"
+msgstr "Aujourd'hui"
+
+msgid "Upcoming"
+msgstr "À venir"
+
+msgid "View"
+msgstr "Voir"
+
+msgid "All types"
+msgstr "Tous les types"
+
+msgid "All locations"
+msgstr "Tous les lieux"
+
+msgid "All organizers"
+msgstr "Tous les organisateurs"
+
+msgid "Search events"
+msgstr "Rechercher un événement"
+
+msgid "Upcoming events"
+msgstr "Événements à venir"
+
+msgid "No events match your search."
+msgstr "Aucun événement ne correspond à votre recherche."
+
+msgid "No events for this period."
+msgstr "Aucun événement pour cette période."
+
+msgid "Show the whole month"
+msgstr "Afficher tout le mois"
+
+msgid "Featured"
+msgstr "En vedette"
+
+msgid "Online"
+msgstr "En ligne"
+
+msgid "All day"
+msgstr "Toute la journée"
+
+msgid "This event has been cancelled."
+msgstr "Cet événement est annulé."
+
+msgid "This event has been postponed. A new date will be announced."
+msgstr "Cet événement est reporté. Une nouvelle date sera annoncée."
+
+msgid "This event has a new date."
+msgstr "Cet événement a une nouvelle date."
+
+msgid "This event now takes place online."
+msgstr "Cet événement a maintenant lieu en ligne."
+
+msgid "When"
+msgstr "Quand"
+
+msgid "Directions"
+msgstr "Itinéraire"
+
+msgid "Where"
+msgstr "Où"
+
+msgid "Organizers"
+msgstr "Organisateurs"
+
+msgid "Organizer"
+msgstr "Organisateur"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Price"
+msgstr "Prix"
+
+msgid "From %1$s per person"
+msgstr "À partir de %1$s par personne"
+
+msgid "per person"
+msgstr "par personne"
+
+msgid "Join the online meeting"
+msgstr "Rejoindre la rencontre en ligne"
+
+msgid "Map"
+msgstr "Carte"
+
+msgid "Larger map"
+msgstr "Agrandir la carte"
+
+msgid "Register"
+msgstr "S'inscrire"
+
+msgid "Join the waitlist"
+msgstr "M'inscrire sur la liste d'attente"
+
+msgid "Full"
+msgstr "Complet"
+
+msgid "Event page"
+msgstr "Page de l'événement"
+
+msgid "Learn more"
+msgstr "En savoir plus"
+
+msgid "Add to calendar"
+msgstr "Ajouter à mon agenda"
+
+msgid "Share"
+msgstr "Partager"
+
+msgid "Copy link"
+msgstr "Copier le lien"
+
+msgid "Load more events"
+msgstr "Plus d'événements"
+
+msgid "Ends in about %1$d h"
+msgstr "Se termine dans environ %1$d h"
+
+msgid "Ends in %1$d min"
+msgstr "Se termine dans %1$d min"
+
+msgid "Nothing is happening right now."
+msgstr "Rien n'est en cours pour le moment."
+
+msgid "Coming up next"
+msgstr "Prochainement"
+
+msgid "First name"
+msgstr "Prénom"
+
+msgid "Last name"
+msgstr "Nom de famille"
+
+msgid "Amount"
+msgstr "Montant"
+
+msgid "Payment method"
+msgstr "Moyen de paiement"
+
+msgid "Payment reference"
+msgstr "Référence de paiement"
+
+msgid "Ticket"
+msgstr "Billet"
+
+msgid "Checked in"
+msgstr "Arrivé·e"
+
+msgid "Events"
+msgstr "Événements"
+
+msgid "Add new event"
+msgstr "Ajouter un événement"
+
+msgid "Edit event"
+msgstr "Modifier l'événement"
+
+msgid "All events"
+msgstr "Tous les événements"
+
+msgid "Event details"
+msgstr "Détails de l'événement"
+
+msgid "Scheduled"
+msgstr "Prévu"
+
+msgid "Does not repeat"
+msgstr "Ne se répète pas"
+
+msgid "Daily"
+msgstr "Chaque jour"
+
+msgid "Weekly"
+msgstr "Chaque semaine"
+
+msgid "Monthly"
+msgstr "Chaque mois"
+
+msgid "Yearly"
+msgstr "Chaque année"
+
+msgid "Mon"
+msgstr "lun."
+
+msgid "Tue"
+msgstr "mar."
+
+msgid "Wed"
+msgstr "mer."
+
+msgid "Thu"
+msgstr "jeu."
+
+msgid "Fri"
+msgstr "ven."
+
+msgid "Sat"
+msgstr "sam."
+
+msgid "Sun"
+msgstr "dim."
+
+msgid "Bilingual (French / English)"
+msgstr "Bilingue (français / anglais)"
+
+msgid "French only"
+msgstr "Français seulement"
+
+msgid "English only"
+msgstr "Anglais seulement"
+
+msgid "Site language"
+msgstr "Langue du site"
+
+msgid "Date and time"
+msgstr "Date et heure"
+
+msgid "Start"
+msgstr "Début"
+
+msgid "End"
+msgstr "Fin"
+
+msgid "All-day event"
+msgstr "Toute la journée"
+
+msgid "Hide end time"
+msgstr "Masquer l'heure de fin"
+
+msgid "Repeat"
+msgstr "Répétition"
+
+msgid "Frequency"
+msgstr "Fréquence"
+
+msgid "Every"
+msgstr "Tous les"
+
+msgid "On"
+msgstr "Les"
+
+msgid "None checked = same weekday as the start date."
+msgstr "Aucun coché = même jour que la date de début."
+
+msgid "Same day of the month (e.g. the 15th)"
+msgstr "Même date chaque mois (ex. le 15)"
+
+msgid "Same weekday of the month (e.g. 2nd Tuesday, last Friday)"
+msgstr "Même jour de la semaine (ex. 2e mardi, dernier vendredi)"
+
+msgid "Ends"
+msgstr "Fin"
+
+msgid "after"
+msgstr "après"
+
+msgid "occurrences"
+msgstr "occurrences"
+
+msgid "on"
+msgstr "le"
+
+msgid "never"
+msgstr "jamais"
+
+msgid "Skip these dates (YYYY-MM-DD, one per line)"
+msgstr "Sauter ces dates (AAAA-MM-JJ, une par ligne)"
+
+msgid "Next dates"
+msgstr "Prochaines dates"
+
+msgid "Details"
+msgstr "Détails"
+
+msgid "Subtitle"
+msgstr "Sous-titre"
+
+msgid "Color"
+msgstr "Couleur"
+
+msgid "Featured event (highlighted, can be shown first)"
+msgstr "Événement vedette (mis en évidence, peut être affiché en premier)"
+
+msgid "Online meeting link (Zoom, Teams, Jitsi…)"
+msgstr "Lien de la rencontre en ligne (Zoom, Teams, Jitsi…)"
+
+msgid "\"Learn more\" link"
+msgstr "Lien « En savoir plus »"
+
+msgid "Location, organizers and event types are set in the side panels."
+msgstr ""
+"Le lieu, les organisateurs et les types se choisissent dans les panneaux "
+"latéraux."
+
+msgid "Accept registrations for this event"
+msgstr "Accepter les inscriptions à cet événement"
+
+msgid "Capacity (seats per date)"
+msgstr "Capacité (places par date)"
+
+msgid "0 = unlimited"
+msgstr "0 = illimitée"
+
+msgid "Max seats per registration"
+msgstr "Places max. par inscription"
+
+msgid "Form language"
+msgstr "Langue du formulaire"
+
+msgid "Enable waitlist when full"
+msgstr "Activer la liste d'attente quand c'est complet"
+
+msgid "Email reminders to registrants before the event"
+msgstr "Envoyer des rappels par courriel aux inscrits avant l'événement"
+
+msgid "(%s day(s) before, set in Settings → Registrations)"
+msgstr "(%s jour(s) avant, réglé dans Réglages → Inscriptions)"
+
+msgid "(automatic reminders are turned off in Settings → Registrations)"
+msgstr ""
+"(les rappels automatiques sont désactivés dans Réglages → Inscriptions)"
+
+msgid "Note added to the reminders (optional)"
+msgstr "Note ajoutée aux rappels (facultatif)"
+
+msgid "E.g. Bring your laptop. Free parking behind the building."
+msgstr ""
+"Ex. : Apportez votre portable. Stationnement gratuit derrière le bâtiment."
+
+msgid "Price per person"
+msgstr "Prix par personne"
+
+msgid "Empty or 0 = free."
+msgstr "Vide ou 0 = gratuit."
+
+msgid ""
+"No payment method is set up yet: paid registrations stay closed until you "
+"enable one."
+msgstr ""
+"Aucun moyen de paiement n'est configuré : les inscriptions payantes restent "
+"fermées tant qu'aucun n'est activé."
+
+msgid "Payment settings"
+msgstr "Réglages des paiements"
+
+msgid "Event date"
+msgstr "Date de l'événement"
+
+msgid "Repeats"
+msgstr "Récurrent"
+
+msgid "+%d waitlisted"
+msgstr "+%d en liste d'attente"
+
+msgid "Duplicate"
+msgstr "Dupliquer"
+
+msgid "%s (copy)"
+msgstr "%s (copie)"
+
+msgid "Registrations are closed for this event."
+msgstr "Les inscriptions sont fermées pour cet événement."
+
+msgid "No tickets are on sale right now."
+msgstr "Aucun billet n’est en vente pour le moment."
+
+msgid "Online registration will open soon."
+msgstr "L'inscription en ligne ouvrira bientôt."
+
+msgid "This event is full."
+msgstr "Cet événement est complet."
+
+msgid "This event is full. You can join the waitlist below."
+msgstr ""
+"Cet événement est complet. Vous pouvez vous inscrire sur la liste d'attente "
+"ci-dessous."
+
+msgid "Phone (optional)"
+msgstr "Téléphone (facultatif)"
+
+msgid "Number of people"
+msgstr "Nombre de personnes"
+
+msgid "Total"
+msgstr "Total"
+
+msgid "Comments (optional)"
+msgstr "Commentaires (facultatif)"
+
+msgid "Allergies, accessibility needs, questions…"
+msgstr "Allergies, besoins d’accessibilité, questions…"
+
+msgid "Preferred language for emails"
+msgstr "Langue préférée pour les courriels"
+
+msgid "I agree that my information is used to manage my registration."
+msgstr "J’accepte que mes renseignements servent à gérer mon inscription."
+
+msgid "Register and pay"
+msgstr "S'inscrire et payer"
+
+msgid "Free"
+msgstr "Gratuit"
+
+msgid ""
+"Thank you! Your registration is confirmed. A confirmation email is on its "
+"way."
+msgstr ""
+"Merci ! Votre inscription est confirmée. Un courriel de confirmation vous a "
+"été envoyé."
+
+msgid ""
+"The event is full: you are on the waitlist. We will email you if a seat "
+"opens up."
+msgstr ""
+"L'événement est complet : vous êtes sur la liste d'attente. Nous vous "
+"écrirons si une place se libère."
+
+msgid "Sorry, the event is full."
+msgstr "Désolé, l'événement est complet."
+
+msgid "This email address is already registered for this event."
+msgstr "Cette adresse courriel est déjà inscrite à cet événement."
+
+msgid "Please correct the fields below."
+msgstr "Veuillez corriger les champs ci-dessous."
+
+msgid "The form expired. Please try again."
+msgstr "Le formulaire a expiré. Veuillez réessayer."
+
+msgid "First and last name are required."
+msgstr "Le prénom et le nom sont obligatoires."
+
+msgid "Enter a valid email address."
+msgstr "Entrez une adresse courriel valide."
+
+msgid "Enter a valid phone number."
+msgstr "Entrez un numéro de téléphone valide."
+
+msgid "The number of people is not allowed."
+msgstr "Ce nombre de personnes n'est pas permis."
+
+msgid "This ticket is no longer available. Please choose another one."
+msgstr "Ce billet n’est plus disponible. Veuillez en choisir un autre."
+
+msgid "Please accept the conditions."
+msgstr "Veuillez accepter les conditions."
+
+msgid "Waitlist: %s"
+msgstr "Liste d'attente : %s"
+
+msgid "Registration confirmed: %s"
+msgstr "Inscription confirmée : %s"
+
+msgid ""
+"The event is currently full. You are on the waitlist and will receive an "
+"email if a seat opens up."
+msgstr ""
+"L'événement est présentement complet. Vous êtes sur la liste d'attente et "
+"recevrez un courriel si une place se libère."
+
+msgid "Your registration is confirmed. We look forward to seeing you!"
+msgstr "Votre inscription est confirmée. Au plaisir de vous voir !"
+
+msgid "A seat opened up: %s"
+msgstr "Une place s'est libérée : %s"
+
+msgid "Good news: a seat opened up and your registration is now confirmed."
+msgstr ""
+"Bonne nouvelle : une place s'est libérée et votre inscription est maintenant"
+" confirmée."
+
+msgid "New registration for %1$s: %2$s"
+msgstr "Nouvelle inscription à %1$s : %2$s"
+
+msgid "Name: %s"
+msgstr "Nom : %s"
+
+msgid "Email: %s"
+msgstr "Courriel : %s"
+
+msgid "Date: %s"
+msgstr "Date : %s"
+
+msgid "People: %d"
+msgstr "Personnes : %d"
+
+msgid "Status: %s"
+msgstr "Statut : %s"
+
+msgid "Comments: %s"
+msgstr "Commentaires : %s"
+
+msgid "Payment: %1$s — %2$s — %3$s"
+msgstr "Paiement : %1$s — %2$s — %3$s"
+
+msgid "Payment to complete: %s"
+msgstr "Paiement à compléter : %s"
+
+msgid ""
+"Your seat is held. To confirm your registration, please complete the "
+"payment:"
+msgstr ""
+"Votre place est réservée. Pour confirmer votre inscription, veuillez "
+"effectuer le paiement :"
+
+msgid "You can also pay another way from this page:"
+msgstr "Vous pouvez aussi payer autrement à partir de cette page :"
+
+msgid ""
+"Good news: a seat opened up for you. It is held for 24 hours: complete the "
+"payment to confirm your registration."
+msgstr ""
+"Bonne nouvelle : une place s'est libérée pour vous. Elle est réservée 24 "
+"heures : effectuez le paiement pour confirmer votre inscription."
+
+msgid "Reminder: %s is tomorrow"
+msgstr "Rappel : %s, c'est demain"
+
+msgid "Reminder: %s is today"
+msgstr "Rappel : %s, c'est aujourd'hui"
+
+msgid "Reminder: %1$s in %2$d days"
+msgstr "Rappel : %1$s dans %2$d jours"
+
+msgid "Hello %s,"
+msgstr "Bonjour %s,"
+
+msgid "Location: %s"
+msgstr "Lieu : %s"
+
+msgid "Online meeting: %s"
+msgstr "Rencontre en ligne : %s"
+
+msgid "Payment received: %1$s (%2$s, ref. %3$s)"
+msgstr "Paiement reçu : %1$s (%2$s, réf. %3$s)"
+
+msgid "Add to your calendar: %s"
+msgstr "Ajouter à votre agenda : %s"
+
+msgid "Can no longer come? Cancel your registration: %s"
+msgstr "Vous ne pouvez plus venir? Annulez votre inscription : %s"
+
+msgid "Log in to see and edit the events you proposed."
+msgstr ""
+"Connectez-vous pour voir et modifier les événements que vous avez proposés."
+
+msgid "Log in"
+msgstr "Se connecter"
+
+msgid "Create an account"
+msgstr "Créer un compte"
+
+msgid "Awaiting review"
+msgstr "En attente"
+
+msgid "Published"
+msgstr "Publié"
+
+msgid "To be corrected"
+msgstr "À corriger"
+
+msgid "My events"
+msgstr "Mes événements"
+
+msgid "The event was withdrawn."
+msgstr "L'événement a été retiré."
+
+msgid "As a trusted partner, your events are published right away."
+msgstr ""
+"En tant que partenaire de confiance, vos événements sont publiés "
+"immédiatement."
+
+msgid "Propose an event"
+msgstr "Proposer un événement"
+
+msgid "You have not proposed any events yet."
+msgstr "Vous n'avez encore proposé aucun événement."
+
+msgid "Edit"
+msgstr "Modifier"
+
+msgid "Withdraw this event? It will be removed from the calendar."
+msgstr "Retirer cet événement ? Il sera enlevé du calendrier."
+
+msgid "Withdraw"
+msgstr "Retirer"
+
+msgid "Trusted partner"
+msgstr "Partenaire de confiance"
+
+msgid "Events proposed by this person are published without review"
+msgstr ""
+"Les événements proposés par cette personne sont publiés sans vérification"
+
+msgid "Calendar behavior"
+msgstr "Fonctionnement du calendrier"
+
+msgid "Typography and colors"
+msgstr "Typographie et couleurs"
+
+msgid "Cards and buttons"
+msgstr "Cartes et boutons"
+
+msgid "Map look"
+msgstr "Apparence des cartes"
+
+msgid "Where maps appear"
+msgstr "Où les cartes apparaissent"
+
+msgid "Registration form"
+msgstr "Formulaire d’inscription"
+
+msgid "After registration"
+msgstr "Après l’inscription"
+
+msgid "Proposal form"
+msgstr "Formulaire de proposition"
+
+msgid "Review and follow-up"
+msgstr "Révision et suivi"
+
+msgid "First day of the week"
+msgstr "Premier jour de la semaine"
+
+msgid "Same as the site (Settings → General)"
+msgstr "Comme le site (Réglages → Général)"
+
+msgid "Monday"
+msgstr "Lundi"
+
+msgid "Sunday"
+msgstr "Dimanche"
+
+msgid "Saturday"
+msgstr "Samedi"
+
+msgid "Time format"
+msgstr "Format de l’heure"
+
+msgid "By language (18 h 30 in French, 6:30 PM in English)"
+msgstr "Selon la langue (18 h 30 en français, 6:30 PM en anglais)"
+
+msgid "24-hour clock (18:30)"
+msgstr "Horloge de 24 heures (18 h 30)"
+
+msgid "12-hour clock (6:30 PM)"
+msgstr "Horloge de 12 heures (6:30 PM)"
+
+msgid "Events per page in lists"
+msgstr "Événements par page dans les listes"
+
+msgid "Used by the \"Upcoming list\" view when the shortcode sets no limit."
+msgstr ""
+"Utilisé par la vue « Liste à venir » quand le code court ne fixe aucune "
+"limite."
+
+msgid "months"
+msgstr "mois"
+
+msgid "How far ahead lists look"
+msgstr "Portée des listes dans le futur"
+
+msgid "words"
+msgstr "mots"
+
+msgid "Summary length in cards"
+msgstr "Longueur du résumé dans les cartes"
+
+msgid ""
+"0 hides the summary. An excerpt written on the event is always used as is."
+msgstr ""
+"0 masque le résumé. Un extrait rédigé sur l’événement est toujours utilisé "
+"tel quel."
+
+msgid "Message when there are no events"
+msgstr "Message quand il n’y a aucun événement"
+
+msgid "Leave empty for the bilingual default message."
+msgstr "Laissez vide pour le message bilingue par défaut."
+
+msgid "Filter bar"
+msgstr "Barre de filtres"
+
+msgid ""
+"Show the type, location and organizer filters by default (a shortcode can "
+"still override it)."
+msgstr ""
+"Afficher par défaut les filtres de type, de lieu et d’organisateur (un code "
+"court peut toujours le modifier)."
+
+msgid "Search box"
+msgstr "Champ de recherche"
+
+msgid "Show the search box by default."
+msgstr "Afficher la boîte de recherche par défaut."
+
+msgid "\"Add to calendar\" button"
+msgstr "Bouton « Ajouter à mon agenda »"
+
+msgid "Google Calendar link and .ics file for Apple and Outlook."
+msgstr "Lien Google Agenda et fichier .ics pour Apple et Outlook."
+
+msgid "Address of event pages"
+msgstr "Adresse des pages d’événements"
+
+msgid ""
+"The word in event links, e.g. /evenements/my-event/. Leave empty for the "
+"default. Links update automatically."
+msgstr ""
+"Le mot dans les liens des événements, p. ex. /evenements/mon-evenement/. "
+"Laissez vide pour la valeur par défaut. Les liens se mettent à jour "
+"automatiquement."
+
+msgid "Font"
+msgstr "Police"
+
+msgid "Same as the theme"
+msgstr "Comme le thème"
+
+msgid "System (clean, fast)"
+msgstr "Système (sobre, rapide)"
+
+msgid "Humanist (friendly)"
+msgstr "Humaniste (conviviale)"
+
+msgid "Rounded"
+msgstr "Arrondi"
+
+msgid "Serif (classic)"
+msgstr "Avec empattement (classique)"
+
+msgid "Monospace"
+msgstr "Chasse fixe"
+
+msgid "Fonts already installed on devices: nothing is downloaded."
+msgstr "Polices déjà installées sur les appareils : rien n’est téléchargé."
+
+msgid "Text size"
+msgstr "Taille du texte"
+
+msgid "Color scheme"
+msgstr "Mode de couleurs"
+
+msgid "Follow the theme"
+msgstr "Suivre le thème"
+
+msgid "Always light"
+msgstr "Toujours clair"
+
+msgid "Always dark"
+msgstr "Toujours sombre"
+
+msgid "Card background"
+msgstr "Fond des cartes"
+
+msgid "Leave empty for a transparent background that blends with the theme."
+msgstr "Laissez vide pour un fond transparent qui se fond dans le thème."
+
+msgid "Shadows"
+msgstr "Ombres"
+
+msgid "None (flat)"
+msgstr "Aucune (plat)"
+
+msgid "Soft"
+msgstr "Douce"
+
+msgid "Medium"
+msgstr "Moyen"
+
+msgid "Strong"
+msgstr "Forte"
+
+msgid "Date badge shape"
+msgstr "Forme de la pastille de date"
+
+msgid "Rounded square"
+msgstr "Carré arrondi"
+
+msgid "Square"
+msgstr "Carré"
+
+msgid "Circle"
+msgstr "Cercle"
+
+msgid "Outline"
+msgstr "Contour"
+
+msgid "Button shape"
+msgstr "Forme des boutons"
+
+msgid "Pill"
+msgstr "Pilule"
+
+msgid "Spacing"
+msgstr "Espacement"
+
+msgid "Compact"
+msgstr "Compact"
+
+msgid "Comfortable"
+msgstr "Confortable"
+
+msgid "Spacious"
+msgstr "Aéré"
+
+msgid "Hover effect"
+msgstr "Effet au survol"
+
+msgid "Cards lift slightly under the mouse."
+msgstr "Les cartes se soulèvent légèrement au passage de la souris."
+
+msgid "Animations"
+msgstr "Animations"
+
+msgid ""
+"Events fade in when the calendar changes. Turned off for visitors who ask "
+"their device for less motion."
+msgstr ""
+"Les événements apparaissent en fondu quand le calendrier change. Désactivé "
+"pour les personnes qui demandent moins d’animations à leur appareil."
+
+msgid "Map style"
+msgstr "Style de carte"
+
+msgid "OpenStreetMap (standard)"
+msgstr "OpenStreetMap (standard)"
+
+msgid "Light (CARTO Positron)"
+msgstr "Clair (CARTO Positron)"
+
+msgid "Dark (CARTO Dark Matter)"
+msgstr "Sombre (CARTO Dark Matter)"
+
+msgid "Colorful (CARTO Voyager)"
+msgstr "Coloré (CARTO Voyager)"
+
+msgid "Humanitarian (HOT)"
+msgstr "Humanitaire (HOT)"
+
+msgid "Topographic (OpenTopoMap)"
+msgstr "Topographique (OpenTopoMap)"
+
+msgid ""
+"All free, no API key. Tiles are loaded from the chosen provider when a "
+"visitor opens a map."
+msgstr ""
+"Tous gratuits, sans clé API. Les tuiles sont chargées depuis le fournisseur "
+"choisi quand une personne ouvre une carte."
+
+msgid "Map height"
+msgstr "Hauteur de la carte"
+
+msgid "Marker color"
+msgstr "Couleur des marqueurs"
+
+msgid ""
+"Leave empty for the classic blue pin. With a color, pins take this color."
+msgstr ""
+"Laissez vide pour l’épingle bleue classique. Avec une couleur, les épingles "
+"prennent cette couleur."
+
+msgid "Black and white map"
+msgstr "Carte en noir et blanc"
+
+msgid "Discreet background that makes colored markers stand out."
+msgstr "Fond discret qui fait ressortir les marqueurs colorés."
+
+msgid "Zoom with the mouse wheel"
+msgstr "Zoomer avec la molette de la souris"
+
+msgid "Off by default so the page scrolls normally over maps."
+msgstr ""
+"Désactivé par défaut pour que la page défile normalement au-dessus des "
+"cartes."
+
+msgid "Map in calendar cards"
+msgstr "Carte dans les cartes du calendrier"
+
+msgid "Map on event pages"
+msgstr "Carte sur les pages d’événements"
+
+msgid "\"Directions\" link opens"
+msgstr "Le lien « Itinéraire » ouvre"
+
+msgid "No directions link"
+msgstr "Aucun lien d’itinéraire"
+
+msgid "\"Larger map\" link"
+msgstr "Lien « Agrandir la carte »"
+
+msgid ""
+"Adds a link under each map to open it full screen with the same service as "
+"directions."
+msgstr ""
+"Ajoute sous chaque carte un lien pour l’ouvrir en plein écran avec le même "
+"service que l’itinéraire."
+
+msgid "Address search limited to"
+msgstr "Recherche d’adresse limitée à"
+
+msgid ""
+"Two-letter country codes separated by commas (ca, us, fr, ht) for the \"Find"
+" on map\" button of locations. Empty = whole world."
+msgstr ""
+"Codes de pays à deux lettres séparés par des virgules (ca, us, fr, ht) pour "
+"le bouton « Trouver sur la carte » des lieux. Vide = monde entier."
+
+msgid "Phone field"
+msgstr "Champ téléphone"
+
+msgid "Optional"
+msgstr "Facultatif"
+
+msgid "Required"
+msgstr "Obligatoire"
+
+msgid "Hidden"
+msgstr "Masqué"
+
+msgid "Comments field"
+msgstr "Champ de commentaires"
+
+msgid ""
+"Lets people add a note (allergies, accessibility needs…). Shown in the "
+"registration list, the CSV export and the notification email."
+msgstr ""
+"Permet d’ajouter une note (allergies, besoins d’accessibilité…). Affichée "
+"dans la liste des inscriptions, l’export CSV et le courriel de notification."
+
+msgid "Consent checkbox"
+msgstr "Case de consentement"
+
+msgid "People must tick it to register (privacy law, photo release…)."
+msgstr ""
+"Les personnes doivent la cocher pour s’inscrire (loi sur la vie privée, "
+"droit à l’image…)."
+
+msgid "Consent text"
+msgstr "Texte du consentement"
+
+msgid "Leave empty for the bilingual default text."
+msgstr "Laissez vide pour le texte bilingue par défaut."
+
+msgid "Show seats left"
+msgstr "Afficher les places restantes"
+
+msgid "\"5 seats left\" under the button and in cards."
+msgstr "« Plus que 5 places » sous le bouton et dans les cartes."
+
+msgid "hours before the start"
+msgstr "heures avant le début"
+
+msgid "Close registrations"
+msgstr "Fermer les inscriptions"
+
+msgid "0 = open until the event starts."
+msgstr "0 = ouvertes jusqu’au début de l’événement."
+
+msgid "Capacity of new events"
+msgstr "Capacité des nouveaux événements"
+
+msgid "Pre-filled on new events. 0 = unlimited."
+msgstr "Prérempli sur les nouveaux événements. 0 = illimité."
+
+msgid "Thank-you page"
+msgstr "Page de remerciement"
+
+msgid ""
+"After a free registration, send people to this page instead of showing the "
+"message on the form."
+msgstr ""
+"Après une inscription gratuite, diriger les personnes vers cette page plutôt"
+" que d’afficher le message sur le formulaire."
+
+msgid "Copy of confirmations (Bcc)"
+msgstr "Copie des confirmations (Cci)"
+
+msgid ""
+"Receive a hidden copy of every confirmation, reminder and ticket sent to "
+"registrants."
+msgstr ""
+"Recevez une copie cachée de chaque confirmation, rappel et billet envoyé aux"
+" personnes inscrites."
+
+msgid "Cancel link in emails"
+msgstr "Lien d’annulation dans les courriels"
+
+msgid ""
+"People can cancel their own registration until the event starts. The seat "
+"goes to the waitlist automatically."
+msgstr ""
+"Les personnes peuvent annuler leur inscription jusqu’au début de "
+"l’événement. La place revient automatiquement à la liste d’attente."
+
+msgid "Guidelines shown above the form"
+msgstr "Consignes affichées au-dessus du formulaire"
+
+msgid "What kind of events you accept, deadlines, rules…"
+msgstr "Types d’événements acceptés, délais, règles…"
+
+msgid "characters"
+msgstr "caractères"
+
+msgid "Minimum description length"
+msgstr "Longueur minimale de la description"
+
+msgid "Default event type"
+msgstr "Type d’événement par défaut"
+
+msgid "Given to proposals when the person chooses no type."
+msgstr "Attribué aux propositions quand la personne ne choisit aucun type."
+
+msgid "Online meeting link field"
+msgstr "Champ du lien de réunion en ligne"
+
+msgid "Image required"
+msgstr "Image obligatoire"
+
+msgid "MB"
+msgstr "Mo"
+
+msgid "Maximum image size"
+msgstr "Taille maximale de l’image"
+
+msgid "per hour"
+msgstr "par heure"
+
+msgid "Proposals allowed per visitor"
+msgstr "Propositions permises par visiteur"
+
+msgid "Protection against spam. Trusted partners have no limit."
+msgstr ""
+"Protection contre le pourriel. Les partenaires de confiance n’ont pas de "
+"limite."
+
+msgid "Send new proposals to"
+msgstr "Envoyer les nouvelles propositions à"
+
+msgid "Leave empty to use the registration notification address."
+msgstr ""
+"Laissez vide pour utiliser l’adresse de notification des inscriptions."
+
+msgid "Thank-you message"
+msgstr "Message de remerciement"
+
+msgid ""
+"Shown after a proposal is sent. Leave empty for the bilingual default "
+"message."
+msgstr ""
+"Affiché après l’envoi d’une proposition. Laissez vide pour le message "
+"bilingue par défaut."
+
+msgid "days"
+msgstr "jours"
+
+msgid "Move old pending proposals to the trash after"
+msgstr "Mettre à la corbeille les anciennes propositions en attente après"
+
+msgid ""
+"0 = never. Proposals whose date has passed and that are still waiting for "
+"review go to the trash (you can restore them for 30 days)."
+msgstr ""
+"0 = jamais. Les propositions dont la date est passée et qui attendent "
+"toujours une révision vont à la corbeille (restaurables pendant 30 jours)."
+
+msgid "— None —"
+msgstr "— Aucune —"
+
+msgid "Choose an image"
+msgstr "Choisir une image"
+
+msgid "Remove"
+msgstr "Retirer"
+
+msgid "Credit card, Apple Pay, Google Pay"
+msgstr "Carte de crédit, Apple Pay, Google Pay"
+
+msgid "Interac e-Transfer"
+msgstr "Virement Interac"
+
+msgid "Pay on site"
+msgstr "Payer sur place"
+
+msgid "Recorded by the team"
+msgstr "Enregistré par l'équipe"
+
+msgid ""
+"Send an Interac e-Transfer of %1$s to %2$s. In the message, write your "
+"registration number: %3$s. Your seat is confirmed when we receive the "
+"payment."
+msgstr ""
+"Envoyez un virement Interac de %1$s à %2$s. Dans le message, indiquez votre "
+"numéro d'inscription : %3$s. Votre place est confirmée à la réception du "
+"paiement."
+
+msgid ""
+"Pay %1$s on site before the event starts. Mention your registration number: "
+"%2$s."
+msgstr ""
+"Payez %1$s sur place avant le début de l'événement. Mentionnez votre numéro "
+"d'inscription : %2$s."
+
+msgid ""
+"Payment received. Your registration is confirmed and a confirmation email is"
+" on its way."
+msgstr ""
+"Paiement reçu. Votre inscription est confirmée et un courriel de "
+"confirmation vous a été envoyé."
+
+msgid ""
+"The payment was cancelled. Your seat is held for a short time: you can try "
+"again below."
+msgstr ""
+"Le paiement a été annulé. Votre place est réservée pour un court moment : "
+"vous pouvez réessayer ci-dessous."
+
+msgid ""
+"The payment could not be completed. No amount was charged. Please try again "
+"or choose another method."
+msgstr ""
+"Le paiement n'a pas pu être effectué. Aucun montant n'a été prélevé. "
+"Réessayez ou choisissez un autre moyen."
+
+msgid ""
+"This registration expired before the payment was completed. Please register "
+"again."
+msgstr ""
+"Cette inscription a expiré avant la fin du paiement. Veuillez vous "
+"réinscrire."
+
+msgid "Registration"
+msgstr "Inscription"
+
+msgid "This registration is paid and confirmed."
+msgstr "Cette inscription est payée et confirmée."
+
+msgid ""
+"These instructions were also sent to you by email. You can also pay another "
+"way:"
+msgstr ""
+"Ces instructions vous ont aussi été envoyées par courriel. Vous pouvez aussi"
+" payer autrement :"
+
+msgid "Pay now"
+msgstr "Payer maintenant"
+
+msgid ""
+"This is a friendly reminder: {event} takes place in {days}. We look forward "
+"to seeing you!"
+msgstr ""
+"Petit rappel amical : {event} a lieu dans {days}. Au plaisir de vous y voir "
+"!"
+
+msgid "a few hours"
+msgstr "quelques heures"
+
+msgid "Link not valid"
+msgstr "Lien non valide"
+
+msgid "This cancellation link is not valid."
+msgstr "Ce lien d’annulation n’est pas valide."
+
+msgid "Registration cancelled"
+msgstr "Inscription annulée"
+
+msgid ""
+"Your registration is cancelled. Thank you for letting us know: your seat "
+"goes to someone else."
+msgstr ""
+"Votre inscription est annulée. Merci de nous avoir prévenus : votre place "
+"revient à quelqu’un d’autre."
+
+msgid "Cancellation not possible"
+msgstr "Annulation impossible"
+
+msgid ""
+"This registration can no longer be cancelled online. Please contact the "
+"organizers."
+msgstr ""
+"Cette inscription ne peut plus être annulée en ligne. Veuillez communiquer "
+"avec les organisateurs."
+
+msgid "%s, do you want to cancel your registration?"
+msgstr "%s, voulez-vous annuler votre inscription?"
+
+msgid ""
+"You paid for this registration: the organizers will contact you about a "
+"refund."
+msgstr ""
+"Vous avez payé cette inscription : les organisateurs communiqueront avec "
+"vous au sujet d’un remboursement."
+
+msgid "Yes, cancel my registration"
+msgstr "Oui, annuler mon inscription"
+
+msgid "Cancel my registration"
+msgstr "Annuler mon inscription"
+
+msgid "Cancellation for %1$s: %2$s"
+msgstr "Annulation pour %1$s : %2$s"
+
+msgid "The person cancelled from the link in their email."
+msgstr "La personne a annulé à partir du lien reçu par courriel."
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "General"
+msgstr "Général"
+
+msgid "Appearance"
+msgstr "Apparence"
+
+msgid "Maps"
+msgstr "Cartes"
+
+msgid "Proposals"
+msgstr "Propositions"
+
+msgid "Payments"
+msgstr "Paiements"
+
+msgid "Shortcode builder"
+msgstr "Générateur de shortcode"
+
+msgid ""
+"Bilingual event calendar, registrations and payments. Changes apply to every"
+" calendar on the site."
+msgstr ""
+"Calendrier d’événements bilingue, inscriptions et paiements. Les changements"
+" s’appliquent à tous les calendriers du site."
+
+msgid "published events"
+msgstr "événements publiés"
+
+msgid "proposals to review"
+msgstr "propositions à réviser"
+
+msgid "Pro active"
+msgstr "Pro actif"
+
+msgid "License required"
+msgstr "Licence requise"
+
+msgid "Settings sections"
+msgstr "Sections des réglages"
+
+msgid "Language and display"
+msgstr "Langue et affichage"
+
+msgid "Default calendar language"
+msgstr "Langue par défaut du calendrier"
+
+msgid "Default view"
+msgstr "Affichage par défaut"
+
+msgid "Open event details"
+msgstr "Ouvrir les détails de l'événement"
+
+msgid "Display"
+msgstr "Affichage"
+
+msgid "Hide past events in monthly views"
+msgstr "Masquer les événements passés dans les vues mensuelles"
+
+msgid "Show share links"
+msgstr "Afficher les liens de partage"
+
+msgid "Add structured data for search engines (JSON-LD)"
+msgstr ""
+"Ajouter les données structurées pour les moteurs de recherche (JSON-LD)"
+
+msgid "Calendar feed"
+msgstr "Flux d'agenda"
+
+msgid "Publish an iCalendar feed of upcoming events"
+msgstr "Publier un flux iCalendar des événements à venir"
+
+msgid "Colors and style"
+msgstr "Couleurs et style"
+
+msgid "Main color"
+msgstr "Couleur principale"
+
+msgid "Accent color (featured events)"
+msgstr "Couleur d’accent (événements vedettes)"
+
+msgid "Event card style"
+msgstr "Style des fiches"
+
+msgid "Color stripe"
+msgstr "Bande de couleur"
+
+msgid "Colored date box"
+msgstr "Pastille de date colorée"
+
+msgid "Minimal"
+msgstr "Minimal"
+
+msgid "Corner rounding (px)"
+msgstr "Arrondi des coins (px)"
+
+msgid "Preview"
+msgstr "Aperçu"
+
+msgid "Live preview"
+msgstr "Aperçu en direct"
+
+msgid "Oct"
+msgstr "oct."
+
+msgid "Community festival"
+msgstr "Fête de quartier"
+
+msgid "Community centre"
+msgstr "Centre communautaire"
+
+msgid "Approximate preview. Save to see the result on your pages."
+msgstr "Aperçu approximatif. Enregistrez pour voir le résultat sur vos pages."
+
+msgid "Show a map for locations with coordinates"
+msgstr "Afficher une carte pour les lieux qui ont des coordonnées"
+
+msgid ""
+"Off by default. When on, the visitor’s browser loads map images from the map"
+" provider chosen below (OpenStreetMap by default), which receives the "
+"visitor’s IP address. Free, no API key."
+msgstr ""
+"Désactivé par défaut. Une fois activé, le navigateur du visiteur charge les "
+"images de carte auprès du fournisseur choisi ci-dessous (OpenStreetMap par "
+"défaut), qui reçoit l’adresse IP du visiteur. Gratuit, sans clé API."
+
+msgid "Zoom level"
+msgstr "Niveau de zoom"
+
+msgid "Notifications and reminders"
+msgstr "Notifications et rappels"
+
+msgid "Notifications"
+msgstr "Notifications"
+
+msgid "Email a notification for each new registration"
+msgstr "Envoyer un avis par courriel à chaque nouvelle inscription"
+
+msgid "Notification address"
+msgstr "Adresse des avis"
+
+msgid "Leave empty to use the site administrator address."
+msgstr "Laisser vide pour utiliser l'adresse de l'administrateur du site."
+
+msgid "Unsaved changes"
+msgstr "Modifications non enregistrées"
+
+msgid "Save changes"
+msgstr "Enregistrer les modifications"
+
+msgid "Authors"
+msgstr "Auteurs"
+
+msgid "Contributors"
+msgstr "Contributeurs"
+
+msgid "Subscribers (all members)"
+msgstr "Abonnés (tous les membres)"
+
+msgid "Who can propose events"
+msgstr "Qui peut proposer des événements"
+
+msgid "Anyone, without an account (otherwise members must log in)"
+msgstr "Tout le monde, sans compte (sinon, les membres doivent se connecter)"
+
+msgid "Published without review"
+msgstr "Publiés sans vérification"
+
+msgid ""
+"Editors and administrators are always trusted. You can also mark a single "
+"person as \"Trusted partner\" on their user profile."
+msgstr ""
+"Les éditeurs et administrateurs sont toujours de confiance. Vous pouvez "
+"aussi cocher « Partenaire de confiance » sur le profil d’une personne."
+
+msgid "Pages"
+msgstr "Pages"
+
+msgid "Proposal form:"
+msgstr "Formulaire de proposition :"
+
+msgid "\"My events\" page for members:"
+msgstr "Page « Mes événements » pour les membres :"
+
+msgid "Saved. Leave empty to keep it, type - to remove it."
+msgstr ""
+"Enregistré. Laissez vide pour le conserver, tapez - pour le supprimer."
+
+msgid "Not set."
+msgstr "Non configuré."
+
+msgid "Currency and seat holding"
+msgstr "Devise et réservation des places"
+
+msgid ""
+"Administrators set a price per person on each event (Event details → "
+"Registrations). Seats are held while people pay."
+msgstr ""
+"Les administrateurs fixent un prix par personne sur chaque événement "
+"(Détails de l'événement → Inscriptions). Les places sont réservées pendant "
+"le paiement."
+
+msgid "Currency"
+msgstr "Devise"
+
+msgid "Hold seats during online payment (minutes)"
+msgstr "Réserver les places pendant le paiement en ligne (minutes)"
+
+msgid "Enable"
+msgstr "Activer"
+
+msgid "Accept PayPal (PayPal account or card through PayPal)"
+msgstr "Accepter PayPal (compte PayPal ou carte par PayPal)"
+
+msgid "Mode"
+msgstr "Mode"
+
+msgid "Test (sandbox)"
+msgstr "Test (sandbox)"
+
+msgid "Live"
+msgstr "Réel"
+
+msgid "Client ID"
+msgstr "Client ID"
+
+msgid "Secret"
+msgstr "Secret"
+
+msgid ""
+"Get these keys at developer.paypal.com → Apps & Credentials (create an app "
+"for your business account)."
+msgstr ""
+"Obtenez ces clés sur developer.paypal.com → Apps & Credentials (créez une "
+"application pour votre compte entreprise)."
+
+msgid "Accept credit cards, Apple Pay and Google Pay with Stripe"
+msgstr "Accepter les cartes de crédit, Apple Pay et Google Pay avec Stripe"
+
+msgid "Secret key"
+msgstr "Clé secrète"
+
+msgid "Webhook signing secret"
+msgstr "Secret de signature du webhook"
+
+msgid "Webhook URL"
+msgstr "URL du webhook"
+
+msgid ""
+"In Stripe → Developers → Webhooks, add this URL with the events "
+"checkout.session.completed and checkout.session.async_payment_succeeded, "
+"then paste the signing secret above. A test key (sk_test_…) runs in test "
+"mode."
+msgstr ""
+"Dans Stripe → Développeurs → Webhooks, ajoutez cette URL avec les événements"
+" checkout.session.completed et checkout.session.async_payment_succeeded, "
+"puis collez le secret de signature ci-dessus. Une clé de test (sk_test_…) "
+"fonctionne en mode test."
+
+msgid "Accept Interac e-Transfers (you confirm each payment by hand)"
+msgstr ""
+"Accepter les virements Interac (vous confirmez chaque paiement à la main)"
+
+msgid "Email that receives transfers"
+msgstr "Courriel qui reçoit les virements"
+
+msgid "Extra instructions"
+msgstr "Instructions supplémentaires"
+
+msgid "Allow paying at the door (cash, debit…)"
+msgstr "Permettre de payer à l’entrée (argent comptant, débit…)"
+
+msgid "Reminder message (French)"
+msgstr "Message de rappel (français)"
+
+msgid "Reminder message (English)"
+msgstr "Message de rappel (anglais)"
+
+msgid "Reminders"
+msgstr "Rappels"
+
+msgid "Email automatic reminders to confirmed registrants"
+msgstr "Envoyer des rappels automatiques aux personnes inscrites confirmées"
+
+msgid ""
+"Sent in each person’s language with the event details (date, place, online "
+"link, calendar file). People who register after a reminder’s moment do not "
+"get that one. Each event can turn reminders off and add a note."
+msgstr ""
+"Envoyés dans la langue de chaque personne avec les détails de l'événement "
+"(date, lieu, lien en ligne, fichier d'agenda). Une personne inscrite après "
+"le moment d'un rappel ne reçoit pas celui-là. Chaque événement peut "
+"désactiver les rappels et ajouter une note."
+
+msgid ""
+"Leave empty to use the message shown in grey. Tags: {first_name} {event} "
+"{days} {date} {time} {location}"
+msgstr ""
+"Laissez vide pour utiliser le message affiché en gris. Balises : "
+"{first_name} {event} {days} {date} {time} {location}"
+
+msgid "Event type"
+msgstr "Type d'événement"
+
+msgid "Location"
+msgstr "Lieu"
+
+msgid ""
+"Choose options, then copy the shortcode into any page. The \"Event "
+"calendar\" block in the editor offers the same options."
+msgstr ""
+"Choisissez les options, puis copiez le shortcode dans n'importe quelle page."
+" Le bloc « Calendrier d'événements » de l'éditeur offre les mêmes options."
+
+msgid "Default"
+msgstr "Par défaut"
+
+msgid "All"
+msgstr "Tous"
+
+msgid "Number of events (list views)"
+msgstr "Nombre d'événements (vues en liste)"
+
+msgid "Options"
+msgstr "Options"
+
+msgid "View switcher"
+msgstr "Sélecteur d'affichage"
+
+msgid "Month grid (month view)"
+msgstr "Grille du mois (vue mois)"
+
+msgid "Featured events only"
+msgstr "Événements vedettes seulement"
+
+msgid "Copy"
+msgstr "Copier"
+
+msgid "Event calendar"
+msgstr "Calendrier d'événements"
+
+msgid "Other dates"
+msgstr "Autres dates"
+
+msgid "Edit my event"
+msgstr "Modifier mon événement"
+
+msgid ""
+"Thank you! Your event was received. Our team will review it and you will get"
+" an email when it is published."
+msgstr ""
+"Merci ! Votre événement a bien été reçu. Notre équipe va le vérifier et vous"
+" recevrez un courriel dès sa publication."
+
+msgid "Thank you! Your event is published in the calendar."
+msgstr "Merci ! Votre événement est publié dans le calendrier."
+
+msgid ""
+"Your changes were saved. They will be visible after review by our team."
+msgstr ""
+"Vos modifications sont enregistrées. Elles seront visibles après "
+"vérification par notre équipe."
+
+msgid "Your changes were saved and are online."
+msgstr "Vos modifications sont enregistrées et en ligne."
+
+msgid "See my events"
+msgstr "Voir mes événements"
+
+msgid ""
+"This event is published. If you change it, it will go back to review before "
+"your changes appear."
+msgstr ""
+"Cet événement est publié. Si vous le modifiez, il repassera en vérification "
+"avant que vos changements apparaissent."
+
+msgid "As a trusted partner, your event will be published right away."
+msgstr ""
+"En tant que partenaire de confiance, votre événement sera publié "
+"immédiatement."
+
+msgid ""
+"Suggest an event for our calendar. It will be published after review by our "
+"team."
+msgstr ""
+"Proposez un événement pour notre calendrier. Il sera publié après "
+"vérification par notre équipe."
+
+msgid "Have an account? Log in to follow and edit your proposals."
+msgstr ""
+"Vous avez un compte ? Connectez-vous pour suivre et modifier vos "
+"propositions."
+
+msgid "Too many submissions. Please try again later."
+msgstr "Trop d’envois. Veuillez réessayer plus tard."
+
+msgid ""
+"The image could not be uploaded (JPG, PNG or WebP, too large or damaged). "
+"Your event was still received."
+msgstr ""
+"L’image n’a pas pu être téléversée (JPG, PNG ou WebP, trop lourde ou "
+"endommagée). Votre événement a tout de même été reçu."
+
+msgid "Enter a title (3 characters or more)."
+msgstr "Entrez un titre (3 caractères ou plus)."
+
+msgid "Enter the start date and time."
+msgstr "Entrez la date et l'heure de début."
+
+msgid "The end date must be after the start date."
+msgstr "La date de fin doit suivre la date de début."
+
+msgid "Describe the event in a few words."
+msgstr "Décrivez l'événement en quelques mots."
+
+msgid "Enter your name."
+msgstr "Entrez votre nom."
+
+msgid "Add an image or poster of the event."
+msgstr "Ajoutez une image ou l’affiche de l’événement."
+
+msgid "The event"
+msgstr "L'événement"
+
+msgid "Event title"
+msgstr "Titre de l'événement"
+
+msgid "Start date"
+msgstr "Date de début"
+
+msgid "Start time"
+msgstr "Heure de début"
+
+msgid "End date"
+msgstr "Date de fin"
+
+msgid "End time"
+msgstr "Heure de fin"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Other location (write below)"
+msgstr "Autre lieu (précisez ci-dessous)"
+
+msgid "Location name and address"
+msgstr "Nom et adresse du lieu"
+
+msgid "Online meeting link (optional)"
+msgstr "Lien de rencontre en ligne (facultatif)"
+
+msgid "Website or ticket link (optional)"
+msgstr "Site web ou billetterie (facultatif)"
+
+msgid "Replace the image (optional, JPG/PNG/WebP, %1$d MB max)"
+msgstr "Remplacer l’image (facultatif, JPG/PNG/WebP, %1$d Mo max.)"
+
+msgid "Image or poster (JPG/PNG/WebP, %1$d MB max)"
+msgstr "Image ou affiche (JPG/PNG/WebP, %1$d Mo max.)"
+
+msgid "Image or poster (optional, JPG/PNG/WebP, %1$d MB max)"
+msgstr "Image ou affiche (facultatif, JPG/PNG/WebP, %1$d Mo max.)"
+
+msgid "Your contact details"
+msgstr "Vos coordonnées"
+
+msgid ""
+"Only our team sees these details. We use them to contact you about this "
+"event."
+msgstr ""
+"Seule notre équipe voit ces renseignements. Ils servent à vous joindre au "
+"sujet de cet événement."
+
+msgid "Your name"
+msgstr "Votre nom"
+
+msgid "Organization (optional)"
+msgstr "Organisme (facultatif)"
+
+msgid ""
+"I confirm this information is accurate and I agree that it may be published "
+"on this site after review."
+msgstr ""
+"Je confirme que ces renseignements sont exacts et j’accepte qu’ils soient "
+"publiés sur ce site après vérification."
+
+msgid "Publish"
+msgstr "Publier"
+
+msgid "Send for review"
+msgstr "Envoyer pour approbation"
+
+msgid "Event published by a trusted partner: %s"
+msgstr "Événement publié par un partenaire de confiance : %s"
+
+msgid ""
+"A trusted partner published or updated this event. No action is needed."
+msgstr ""
+"Un partenaire de confiance a publié ou modifié cet événement. Aucune action "
+"requise."
+
+msgid "Event changed, to review: %s"
+msgstr "Événement modifié, à vérifier : %s"
+
+msgid ""
+"The person who proposed this event changed it. It is waiting for your "
+"approval again."
+msgstr ""
+"La personne qui a proposé cet événement l'a modifié. Il attend de nouveau "
+"votre approbation."
+
+msgid "Event to review: %s"
+msgstr "Événement à approuver : %s"
+
+msgid "A new event was proposed on the site and is waiting for your approval."
+msgstr ""
+"Un nouvel événement a été proposé sur le site et attend votre approbation."
+
+msgid "Proposed by: %s"
+msgstr "Proposé par : %s"
+
+msgid "Review and publish: %s"
+msgstr "Vérifier et publier : %s"
+
+msgid "Your event is published: %s"
+msgstr "Votre événement est publié : %s"
+
+msgid "Good news: your event is now published in our calendar."
+msgstr ""
+"Bonne nouvelle : votre événement est maintenant publié dans notre "
+"calendrier."
+
+msgid "Event received: %s"
+msgstr "Événement reçu : %s"
+
+msgid ""
+"Thank you! We received your event. Our team will review it and you will get "
+"an email when it is published."
+msgstr ""
+"Merci ! Nous avons bien reçu votre événement. Notre équipe va le vérifier et"
+" vous recevrez un courriel dès sa publication."
+
+msgid "Proposed by"
+msgstr "Proposé par"
+
+msgid "Received on %s"
+msgstr "Reçu le %s"
+
+msgid ""
+"Check the details, add a location or organizer if needed, then click "
+"Publish. The person will be notified by email."
+msgstr ""
+"Vérifiez les renseignements, ajoutez un lieu ou un organisateur au besoin, "
+"puis cliquez sur Publier. La personne sera avisée par courriel."
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Latitude"
+msgstr "Latitude"
+
+msgid "Longitude"
+msgstr "Longitude"
+
+msgid "Website"
+msgstr "Site web"
+
+msgid "Locations"
+msgstr "Lieux"
+
+msgid "Add new location"
+msgstr "Ajouter un lieu"
+
+msgid "Edit location"
+msgstr "Modifier le lieu"
+
+msgid "Add new organizer"
+msgstr "Ajouter un organisateur"
+
+msgid "Edit organizer"
+msgstr "Modifier l'organisateur"
+
+msgid "Event types"
+msgstr "Types d'événements"
+
+msgid "Add new event type"
+msgstr "Ajouter un type"
+
+msgid "Edit event type"
+msgstr "Modifier le type"
+
+msgid "None"
+msgstr "Aucun"
+
+msgid "Manage locations"
+msgstr "Gérer les lieux"
+
+msgid "Find coordinates from the address"
+msgstr "Trouver les coordonnées à partir de l'adresse"
+
+msgid ""
+"Uses the free OpenStreetMap Nominatim service. You can also drag the marker."
+msgstr ""
+"Utilise le service gratuit Nominatim d’OpenStreetMap. Vous pouvez aussi "
+"déplacer le repère."
+
+msgid "Next events as compact cards."
+msgstr "Prochains événements en fiches compactes."
+
+msgid "Title"
+msgstr "Titre"
+
+msgid "Number of events"
+msgstr "Nombre d'événements"
+
+msgid "Event type (slug, optional)"
+msgstr "Type d'événement (identifiant, facultatif)"
+
+msgid "Add your OpenAI API key in Settings → Integrations first."
+msgstr "Ajoutez d’abord votre clé API OpenAI dans Réglages → Intégrations."
+
+msgid "Write at least a title or a few notes first."
+msgstr "Écrivez d’abord au moins un titre ou quelques notes."
+
+msgid "The answer could not be read. Please try again."
+msgstr "La réponse n’a pas pu être lue. Veuillez réessayer."
+
+msgid "Writing assistant (AI)"
+msgstr "Assistant de rédaction (IA)"
+
+msgid ""
+"Suggests titles, subtitles, descriptions and social media posts from your "
+"event details."
+msgstr ""
+"Propose des titres, sous-titres, descriptions et publications pour les "
+"réseaux sociaux à partir des détails de votre événement."
+
+msgid "Add an OpenAI API key"
+msgstr "Ajouter une clé API OpenAI"
+
+msgid "Notes for the assistant (optional)"
+msgstr "Notes pour l’assistant (facultatif)"
+
+msgid "E.g. for newcomers, free snacks, bring a laptop, friendly tone"
+msgstr ""
+"Ex. : pour les personnes nouvellement arrivées, collation gratuite, apportez"
+" un portable, ton chaleureux"
+
+msgid "French"
+msgstr "Français"
+
+msgid "English"
+msgstr "Anglais"
+
+msgid "Bilingual"
+msgstr "Bilingue"
+
+msgid "Titles"
+msgstr "Titres"
+
+msgid "Social posts"
+msgstr "Publications sociales"
+
+msgid ""
+"Suggestions only: check dates, prices and names before publishing. The event"
+" details (no personal data) are sent to OpenAI."
+msgstr ""
+"Suggestions seulement : vérifiez les dates, les prix et les noms avant de "
+"publier. Les détails de l’événement (aucune donnée personnelle) sont envoyés"
+" à OpenAI."
+
+msgid "API key missing."
+msgstr "Clé API manquante."
+
+msgid "This API key does not allow this action."
+msgstr "Cette clé API ne permet pas cette action."
+
+msgid "Too many requests. Try again in a minute."
+msgstr "Trop de requêtes. Réessayez dans une minute."
+
+msgid "Invalid API key."
+msgstr "Clé API non valide."
+
+msgid "API key"
+msgstr "Clé API"
+
+msgid "Event API"
+msgstr "API des événements"
+
+msgid ""
+"Lets another application (website, mobile app, Power Automate, Zapier…) read"
+" and manage your events. Each key has its own permissions and can be revoked"
+" at any time."
+msgstr ""
+"Permet à une autre application (site Web, application mobile, Power "
+"Automate, Zapier…) de lire et de gérer vos événements. Chaque clé a ses "
+"propres permissions et peut être révoquée en tout temps."
+
+msgid "New key — copy it now, it will not be shown again:"
+msgstr "Nouvelle clé — copiez-la maintenant, elle ne sera plus affichée :"
+
+msgid "Permissions"
+msgstr "Permissions"
+
+msgid "Last used"
+msgstr "Dernière utilisation"
+
+msgid "No key yet."
+msgstr "Aucune clé pour l’instant."
+
+msgid "Revoke"
+msgstr "Révoquer"
+
+msgid "Key name, e.g. Mobile app"
+msgstr "Nom de la clé, ex. : Application mobile"
+
+msgid "Read events"
+msgstr "Lire les événements"
+
+msgid "Create and edit events"
+msgstr "Créer et modifier des événements"
+
+msgid "Read registrations (personal data)"
+msgstr "Lire les inscriptions (données personnelles)"
+
+msgid "Create a key"
+msgstr "Créer une clé"
+
+msgid "How to use the API"
+msgstr "Comment utiliser l’API"
+
+msgid ""
+"Fields for POST/PATCH: title, description, start, end, all_day, location, "
+"address, lat, lng, organizer, types, url, online, price, capacity, status "
+"(publish or draft). Dates in the site time zone."
+msgstr ""
+"Champs pour POST/PATCH : title, description, start, end, all_day, location, "
+"address, lat, lng, organizer, types, url, online, price, capacity, status "
+"(publish ou draft). Dates dans le fuseau horaire du site."
+
+msgid "Event not found."
+msgstr "Événement introuvable."
+
+msgid "A title and a valid start date are required."
+msgstr "Un titre et une date de début valide sont requis."
+
+msgid "Shortcode generator"
+msgstr "Générateur de shortcode"
+
+msgid "No upcoming event to count down to."
+msgstr "Aucun événement à venir pour le compte à rebours."
+
+msgid ""
+"Pick the options: the preview updates live. Copy the shortcode into a page, "
+"a Gutenberg \"Shortcode\" block, an Elementor \"Shortcode\" widget or any "
+"page builder."
+msgstr ""
+"Choisissez les options : l'aperçu se met à jour en direct. Copiez le "
+"shortcode dans une page, un bloc Gutenberg « Code court », un widget "
+"Elementor « Shortcode » ou tout constructeur de pages."
+
+msgid "Calendar"
+msgstr "Calendrier"
+
+msgid "Countdown"
+msgstr "Compte à rebours"
+
+msgid "Other shortcodes"
+msgstr "Autres shortcodes"
+
+msgid "Event details open"
+msgstr "Ouverture des détails de l'événement"
+
+msgid "Start at month"
+msgstr "Commencer au mois"
+
+msgid "Which events"
+msgstr "Quels événements"
+
+msgid "Featured events"
+msgstr "Événements vedettes"
+
+msgid "Normal order"
+msgstr "Ordre normal"
+
+msgid "Show first"
+msgstr "Afficher en premier"
+
+msgid "Ctrl/Cmd + click to select several."
+msgstr "Ctrl/Cmd + clic pour en choisir plusieurs."
+
+msgid "Hide past events"
+msgstr "Masquer les événements passés"
+
+msgid "Compact (no toolbar, for sidebars)"
+msgstr "Compact (sans barre d'outils, pour les barres latérales)"
+
+msgid "Next upcoming event"
+msgstr "Prochain événement à venir"
+
+msgid "Only this event type (next upcoming)"
+msgstr "Seulement ce type d'événement (prochain à venir)"
+
+msgid "Public form to propose an event."
+msgstr "Formulaire public pour proposer un événement."
+
+msgid "Events proposed by the logged-in visitor."
+msgstr "Événements proposés par le visiteur connecté."
+
+msgid "Registration form of one event."
+msgstr "Formulaire d'inscription d'un événement."
+
+msgid "Shortcode"
+msgstr "Shortcode"
+
+msgid "Check-in"
+msgstr "Accueil"
+
+msgid "Welcome!"
+msgstr "Bienvenue !"
+
+msgid "Already checked in at %s"
+msgstr "Déjà accueilli·e à %s"
+
+msgid "Unknown ticket"
+msgstr "Billet inconnu"
+
+msgid "Registration not confirmed"
+msgstr "Inscription non confirmée"
+
+msgid "Ticket for another event or date"
+msgstr "Billet pour un autre événement ou une autre date"
+
+msgid "Check-in cancelled"
+msgstr "Arrivée annulée"
+
+msgid "people"
+msgstr "personnes"
+
+msgid "Undo"
+msgstr "Annuler"
+
+msgid "Check in"
+msgstr "Enregistrer l’arrivée"
+
+msgid ""
+"The camera is not available here. Type the code instead (camera scanning "
+"needs HTTPS)."
+msgstr ""
+"La caméra n’est pas disponible ici. Tapez plutôt le code (la lecture par "
+"caméra nécessite HTTPS)."
+
+msgid "Start the camera"
+msgstr "Démarrer la caméra"
+
+msgid "Stop the camera"
+msgstr "Arrêter la caméra"
+
+msgid "Nobody is confirmed for this date yet."
+msgstr "Personne n’est encore confirmé pour cette date."
+
+msgid "Or type the ticket code"
+msgstr "Ou tapez le code du billet"
+
+msgid "people checked in"
+msgstr "personnes arrivées"
+
+msgid "Search a name, email or code"
+msgstr "Rechercher un nom, un courriel ou un code"
+
+msgid "Valid ticket. Show it at the entrance."
+msgstr "Billet valide. Présentez-le à l’entrée."
+
+msgid "Open the check-in screen"
+msgstr "Ouvrir l’écran d’accueil"
+
+msgid "No icon"
+msgstr "Aucune icône"
+
+msgid "Music"
+msgstr "Musique"
+
+msgid "Guitar"
+msgstr "Guitare"
+
+msgid "Drum"
+msgstr "Tambour"
+
+msgid "Theater"
+msgstr "Théâtre"
+
+msgid "Film"
+msgstr "Cinéma"
+
+msgid "Art"
+msgstr "Art"
+
+msgid "Photo"
+msgstr "Photo"
+
+msgid "Reading"
+msgstr "Lecture"
+
+msgid "Writing"
+msgstr "Écriture"
+
+msgid "Training"
+msgstr "Formation"
+
+msgid "Workshop"
+msgstr "Atelier"
+
+msgid "Computer"
+msgstr "Informatique"
+
+msgid "Talk"
+msgstr "Conférence"
+
+msgid "Community"
+msgstr "Communauté"
+
+msgid "Networking"
+msgstr "Réseautage"
+
+msgid "Family"
+msgstr "Famille"
+
+msgid "Children"
+msgstr "Enfants"
+
+msgid "Seniors"
+msgstr "Aînés"
+
+msgid "Heart"
+msgstr "Cœur"
+
+msgid "Health"
+msgstr "Santé"
+
+msgid "Mental health"
+msgstr "Santé mentale"
+
+msgid "Justice / rights"
+msgstr "Justice / droits"
+
+msgid "Advocacy"
+msgstr "Défense des droits"
+
+msgid "World"
+msgstr "Monde"
+
+msgid "Flag"
+msgstr "Drapeau"
+
+msgid "Food"
+msgstr "Repas"
+
+msgid "Coffee"
+msgstr "Café"
+
+msgid "Celebration"
+msgstr "Célébration"
+
+msgid "Birthday"
+msgstr "Anniversaire"
+
+msgid "Gift"
+msgstr "Cadeau"
+
+msgid "Star"
+msgstr "Étoile"
+
+msgid "Award"
+msgstr "Prix"
+
+msgid "Soccer"
+msgstr "Soccer"
+
+msgid "Basketball"
+msgstr "Basketball"
+
+msgid "Sport"
+msgstr "Sport"
+
+msgid "Outdoors"
+msgstr "Plein air"
+
+msgid "Nature"
+msgstr "Nature"
+
+msgid "Summer"
+msgstr "Été"
+
+msgid "Winter"
+msgstr "Hiver"
+
+msgid "Worship"
+msgstr "Culte"
+
+msgid "Volunteering"
+msgstr "Bénévolat"
+
+msgid "Fundraising"
+msgstr "Collecte de fonds"
+
+msgid "Employment"
+msgstr "Emploi"
+
+msgid "Business"
+msgstr "Entreprise"
+
+msgid "Institution"
+msgstr "Institution"
+
+msgid "Virtual reality"
+msgstr "Réalité virtuelle"
+
+msgid "Announcement"
+msgstr "Annonce"
+
+msgid "Gradient: second color"
+msgstr "Dégradé : deuxième couleur"
+
+msgid "Gradient angle"
+msgstr "Angle du dégradé"
+
+msgid "Icon"
+msgstr "Icône"
+
+msgid "This address is not valid."
+msgstr "Cette adresse n’est pas valide."
+
+msgid "The server answered with the error %d."
+msgstr "Le serveur a répondu avec l’erreur %d."
+
+msgid "Import / export"
+msgstr "Importer / exporter"
+
+msgid "Import finished: %1$d created, %2$d updated, %3$d skipped."
+msgstr "Importation terminée : %1$d créés, %2$d mis à jour, %3$d ignorés."
+
+msgid "See the events"
+msgstr "Voir les événements"
+
+msgid "The calendar could not be downloaded:"
+msgstr "Le calendrier n’a pas pu être téléchargé :"
+
+msgid "The file is too large (5 MB maximum)."
+msgstr "Le fichier est trop volumineux (5 Mo maximum)."
+
+msgid "%1$d events found (%2$s)."
+msgstr "%1$d événements trouvés (%2$s)."
+
+msgid "Ignored (no title or no valid date): %s."
+msgstr "Ignorés (sans titre ou sans date valide) : %s."
+
+msgid "Import %d events"
+msgstr "Importer %d événements"
+
+msgid ""
+"Events imported before from the same source are updated instead of "
+"duplicated."
+msgstr ""
+"Les événements déjà importés de la même source sont mis à jour plutôt que "
+"dupliqués."
+
+msgid "Import a file"
+msgstr "Importer un fichier"
+
+msgid ""
+"CSV (Excel, Google Sheets) or ICS (Google Calendar, Outlook, Apple Calendar "
+"export)."
+msgstr ""
+"CSV (Excel, Google Sheets) ou ICS (exportation Google Calendar, Outlook, "
+"Apple Calendar)."
+
+msgid "CSV columns"
+msgstr "Colonnes CSV"
+
+msgid ""
+"First line = column names, in French or English. Required: title (titre) and"
+" start (début). Optional: end (fin), start_time, end_time, all_day, "
+"description, location (lieu), address (adresse), lat, lng, organizer "
+"(organisateur), types, url (lien), online, price (prix), capacity (places), "
+"color, featured. Dates: 2026-10-17 14:00 or 17/10/2026 14h00."
+msgstr ""
+"Première ligne = noms des colonnes, en français ou en anglais. Obligatoires "
+": titre (title) et début (start). Facultatives : fin (end), start_time, "
+"end_time, all_day, description, lieu (location), adresse (address), lat, "
+"lng, organisateur (organizer), types, lien (url), online, prix (price), "
+"places (capacity), color, featured. Dates : 2026-10-17 14:00 ou 17/10/2026 "
+"14h00."
+
+msgid "Download a sample file"
+msgstr "Télécharger un fichier exemple"
+
+msgid "Import from a link"
+msgstr "Importer à partir d’un lien"
+
+msgid ""
+"Public calendar address (ICS / webcal — e.g. the \"secret address in iCal "
+"format\" of a Google calendar) or an RSS feed of events."
+msgstr ""
+"Adresse publique d’un calendrier (ICS / webcal — ex. : l’« adresse secrète "
+"au format iCal » d’un agenda Google) ou flux RSS d’événements."
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Automatic"
+msgstr "Automatique"
+
+msgid "Export and feeds"
+msgstr "Exportation et flux"
+
+msgid "Upcoming events (CSV)"
+msgstr "Événements à venir (CSV)"
+
+msgid "All events (CSV)"
+msgstr "Tous les événements (CSV)"
+
+msgid ""
+"The CSV uses the import columns: edit it in Excel and import it back to "
+"update events."
+msgstr ""
+"Le CSV utilise les colonnes d’importation : modifiez-le dans Excel, puis "
+"réimportez-le pour mettre à jour les événements."
+
+msgid "RSS feed of upcoming events"
+msgstr "Flux RSS des événements à venir"
+
+msgid "Calendar subscription (ICS)"
+msgstr "Abonnement au calendrier (ICS)"
+
+msgid "Synced calendars"
+msgstr "Calendriers synchronisés"
+
+msgid "None yet. Import from a link and choose \"Keep in sync\"."
+msgstr ""
+"Aucun pour l’instant. Importez à partir d’un lien et choisissez « Garder "
+"synchronisé »."
+
+msgid "Last sync"
+msgstr "Dernière synchronisation"
+
+msgid "Every day"
+msgstr "Chaque jour"
+
+msgid "Every hour"
+msgstr "Chaque heure"
+
+msgid "%1$d events · %2$d new · %3$d updated"
+msgstr "%1$d événements · %2$d nouveaux · %3$d mis à jour"
+
+msgid "Sync now"
+msgstr "Synchroniser maintenant"
+
+msgid "Stop syncing"
+msgstr "Arrêter la synchronisation"
+
+msgid "New events"
+msgstr "Nouveaux événements"
+
+msgid "Drafts (to review)"
+msgstr "Brouillons (à réviser)"
+
+msgid "Accept registrations for the imported events"
+msgstr "Accepter les inscriptions aux événements importés"
+
+msgid "Keep in sync"
+msgstr "Garder synchronisé"
+
+msgid "No, import once"
+msgstr "Non, importer une seule fois"
+
+msgid "New registration"
+msgstr "Nouvelle inscription"
+
+msgid "Registration paid"
+msgstr "Inscription payée"
+
+msgid "Person checked in"
+msgstr "Personne arrivée"
+
+msgid "Event published"
+msgstr "Événement publié"
+
+msgid "Event proposed by the public"
+msgstr "Événement proposé par le public"
+
+msgid "Integrations"
+msgstr "Intégrations"
+
+msgid "AI writing assistant (OpenAI)"
+msgstr "Assistant de rédaction IA (OpenAI)"
+
+msgid ""
+"Create a key at platform.openai.com → API keys. Usage is billed by OpenAI to"
+" your account (a few cents per suggestion)."
+msgstr ""
+"Créez une clé sur platform.openai.com → API keys. L’utilisation est facturée"
+" par OpenAI à votre compte (quelques cents par suggestion)."
+
+msgid "Model"
+msgstr "Modèle"
+
+msgid "Zoom and Jitsi"
+msgstr "Zoom et Jitsi"
+
+msgid ""
+"Jitsi Meet links need no account. For Zoom, create a \"Server-to-Server "
+"OAuth\" app in the Zoom App Marketplace with the scope meeting:write, then "
+"copy its three credentials here."
+msgstr ""
+"Les liens Jitsi Meet ne nécessitent aucun compte. Pour Zoom, créez une "
+"application « Server-to-Server OAuth » dans le Zoom App Marketplace avec la "
+"portée meeting:write, puis copiez ses trois identifiants ici."
+
+msgid "Webhooks (Zapier, Make, IFTTT, n8n…)"
+msgstr "Webhooks (Zapier, Make, IFTTT, n8n…)"
+
+msgid ""
+"Each selected event sends a JSON message (POST) to these addresses: use a "
+"\"Catch Hook\" in Zapier, a \"Custom webhook\" in Make or a \"Webhooks\" "
+"applet in IFTTT to add registrants to a mailing list, a spreadsheet, a CRM, "
+"Teams or Slack."
+msgstr ""
+"Chaque événement sélectionné envoie un message JSON (POST) à ces adresses : "
+"utilisez un « Catch Hook » dans Zapier, un « Custom webhook » dans Make ou "
+"une applet « Webhooks » dans IFTTT pour ajouter les personnes inscrites à "
+"une liste d’envoi, un tableur, un CRM, Teams ou Slack."
+
+msgid "Addresses (one per line)"
+msgstr "Adresses (une par ligne)"
+
+msgid "Send on"
+msgstr "Envoyer lors de"
+
+msgid "Signature"
+msgstr "Signature"
+
+msgid ""
+"Header X-CevReg-Signature = sha256=HMAC-SHA256(body, this secret). Optional "
+"check on the receiving side."
+msgstr ""
+"En-tête X-CevReg-Signature = sha256=HMAC-SHA256(corps, ce secret). "
+"Vérification facultative du côté récepteur."
+
+msgid "Send a test message"
+msgstr "Envoyer un message test"
+
+msgid "Last deliveries"
+msgstr "Derniers envois"
+
+msgid "Test message: %1$d of %2$d addresses answered OK."
+msgstr "Message test : %1$d adresses sur %2$d ont répondu OK."
+
+msgid "Zoom refused the credentials."
+msgstr "Zoom a refusé les identifiants."
+
+msgid ""
+"Save the event with its date first, and set up Zoom in Settings → "
+"Integrations."
+msgstr ""
+"Enregistrez d’abord l’événement avec sa date, puis configurez Zoom dans "
+"Réglages → Intégrations."
+
+msgid "Zoom did not create the meeting."
+msgstr "Zoom n’a pas créé la réunion."
+
+msgid "Online meeting"
+msgstr "Réunion en ligne"
+
+msgid ""
+"Creates the link and puts it in \"Online meeting link\". Registrants receive"
+" it in their confirmation."
+msgstr ""
+"Crée le lien et l’insère dans « Lien de la réunion en ligne ». Les personnes"
+" inscrites le reçoivent dans leur confirmation."
+
+msgid "Jitsi Meet link"
+msgstr "Lien Jitsi Meet"
+
+msgid "Create a Zoom meeting"
+msgstr "Créer une réunion Zoom"
+
+msgid "Zoom meeting %s"
+msgstr "Réunion Zoom %s"
+
+msgid "Writing…"
+msgstr "Rédaction…"
+
+msgid "Use"
+msgstr "Utiliser"
+
+msgid "Added to the description."
+msgstr "Ajouté à la description."
+
+msgid "Replace the description"
+msgstr "Remplacer la description"
+
+msgid "Add at the end"
+msgstr "Ajouter à la fin"
+
+msgid "Link added. Save the event."
+msgstr "Lien ajouté. Enregistrez l’événement."
+
+msgid "Something went wrong."
+msgstr "Une erreur est survenue."
+
+msgid "Vote"
+msgstr "Voter"
+
+msgid "See the results"
+msgstr "Voir les résultats"
+
+msgid "Thank you for voting!"
+msgstr "Merci d’avoir voté !"
+
+msgid "Poll closed"
+msgstr "Sondage fermé"
+
+msgid "Poll and reviews"
+msgstr "Sondage et avis"
+
+msgid "Poll question"
+msgstr "Question du sondage"
+
+msgid "E.g. Which workshop should we do next?"
+msgstr "Ex. : Quel atelier devrions-nous offrir ensuite ?"
+
+msgid "Answers (one per line, 2 to 8)"
+msgstr "Réponses (une par ligne, de 2 à 8)"
+
+msgid "Voting open"
+msgstr "Vote ouvert"
+
+msgid "Show results before voting"
+msgstr "Afficher les résultats avant le vote"
+
+msgid "Reset the results"
+msgstr "Réinitialiser les résultats"
+
+msgid ""
+"The poll appears on the event page. You can also place it anywhere with the "
+"shortcode:"
+msgstr ""
+"Le sondage apparaît sur la page de l’événement. Vous pouvez aussi le placer "
+"n’importe où avec le code court :"
+
+msgid "Turn off reviews for this event"
+msgstr "Désactiver les avis pour cet événement"
+
+msgid "Views and countdown"
+msgstr "Vues et compte à rebours"
+
+msgid "Design details"
+msgstr "Détails de design"
+
+msgid "Tickets and check-in"
+msgstr "Billets et accueil"
+
+msgid "Saved events, reviews and polls"
+msgstr "Favoris, avis et sondages"
+
+msgid "Import and RSS feed"
+msgstr "Importation et flux RSS"
+
+msgid "AI writing assistant"
+msgstr "Assistant de rédaction IA"
+
+msgid "Zoom, webhooks and API"
+msgstr "Zoom, webhooks et API"
+
+msgid "View on phones"
+msgstr "Vue sur téléphone"
+
+msgid "Same as on computers"
+msgstr "Comme sur ordinateur"
+
+msgid "Day"
+msgstr "Jour"
+
+msgid ""
+"Grids (full month, week, year) are hard to read on small screens: they "
+"switch to this view automatically."
+msgstr ""
+"Les grilles (mois complet, semaine, année) sont difficiles à lire sur petit "
+"écran : elles passent automatiquement à cette vue."
+
+msgid "Events shown per day in the full grid"
+msgstr "Événements affichés par jour dans la grille complète"
+
+msgid "Beyond that, a \"+2 more\" link opens the day."
+msgstr "Au-delà, un lien « +2 de plus » ouvre la journée."
+
+msgid "Start time in the full grid"
+msgstr "Heure de début dans la grille complète"
+
+msgid "Hide empty days in the week view"
+msgstr "Masquer les jours vides dans la vue semaine"
+
+msgid "Number of events per month in the year view"
+msgstr "Nombre d’événements par mois dans la vue année"
+
+msgid "Slider height"
+msgstr "Hauteur du diaporama"
+
+msgid "Events in the slider"
+msgstr "Événements dans le diaporama"
+
+msgid "Countdown on slides"
+msgstr "Compte à rebours sur les diapositives"
+
+msgid "Show seconds in countdowns"
+msgstr "Afficher les secondes dans les comptes à rebours"
+
+msgid "Countdown style"
+msgstr "Style du compte à rebours"
+
+msgid "Boxes"
+msgstr "Cases"
+
+msgid "Colored boxes"
+msgstr "Cases colorées"
+
+msgid "Minimal (numbers only)"
+msgstr "Minimal (chiffres seulement)"
+
+msgid "Pop-up window width"
+msgstr "Largeur de la fenêtre surgissante"
+
+msgid "Image in the pop-up window"
+msgstr "Image dans la fenêtre surgissante"
+
+msgid "Label of featured events"
+msgstr "Libellé des événements en vedette"
+
+msgid ""
+"For example \"Must see\" or \"Coup de cœur\". Leave empty for the bilingual "
+"default."
+msgstr ""
+"Par exemple « À ne pas manquer » ou « Coup de cœur ». Laissez vide pour le "
+"libellé bilingue par défaut."
+
+msgid "Icon size"
+msgstr "Taille des icônes"
+
+msgid "Default gradient angle"
+msgstr "Angle de dégradé par défaut"
+
+msgid "Used by events that have a gradient but no angle of their own."
+msgstr "Utilisé par les événements qui ont un dégradé sans angle propre."
+
+msgid "Image size in \"With image\" cards"
+msgstr "Taille de l’image des cartes « Avec image »"
+
+msgid "Ticket paper size"
+msgstr "Format de papier des billets"
+
+msgid "Letter (North America)"
+msgstr "Lettre (Amérique du Nord)"
+
+msgid "Logo on tickets"
+msgstr "Logo sur les billets"
+
+msgid "Shown in the colored band of the PDF ticket. JPEG or PNG."
+msgstr "Affiché dans la bande colorée du billet PDF. JPEG ou PNG."
+
+msgid "Amount paid on tickets"
+msgstr "Montant payé sur les billets"
+
+msgid "Text at the bottom of tickets"
+msgstr "Texte au bas des billets"
+
+msgid ""
+"Show this ticket at the entrance, printed or on your phone. The QR code is "
+"personal: do not share it."
+msgstr ""
+"Présentez ce billet à l’entrée, imprimé ou sur votre téléphone. Le code QR "
+"est personnel : ne le partagez pas."
+
+msgid "Sound and vibration when scanning"
+msgstr "Son et vibration lors du balayage"
+
+msgid "Allow undoing a check-in"
+msgstr "Permettre d’annuler un accueil"
+
+msgid "Show how many people saved an event"
+msgstr "Afficher combien de personnes ont ajouté un événement aux favoris"
+
+msgid "hours before"
+msgstr "heures avant"
+
+msgid "Saved-event reminder"
+msgstr "Rappel des favoris"
+
+msgid "Minimum review length"
+msgstr "Longueur minimale des avis"
+
+msgid "Reviews shown per event"
+msgstr "Avis affichés par événement"
+
+msgid "Email me each new review"
+msgstr "M’envoyer chaque nouvel avis par courriel"
+
+msgid "Poll bar color"
+msgstr "Couleur des barres de sondage"
+
+msgid "Leave empty to use the main color."
+msgstr "Laissez vide pour utiliser la couleur principale."
+
+msgid "Show the number of votes"
+msgstr "Afficher le nombre de votes"
+
+msgid "Imported events are"
+msgstr "Les événements importés sont"
+
+msgid "Accept registrations for imported events"
+msgstr "Accepter les inscriptions aux événements importés"
+
+msgid "Default choice on the Import screen."
+msgstr "Choix par défaut sur l’écran Importer."
+
+msgid "Events in the RSS feed"
+msgstr "Événements dans le flux RSS"
+
+msgid "RSS feed covers"
+msgstr "Le flux RSS couvre"
+
+msgid "Writing tone"
+msgstr "Ton de rédaction"
+
+msgid "Warm and welcoming"
+msgstr "Chaleureux et accueillant"
+
+msgid "Professional"
+msgstr "Professionnel"
+
+msgid "Enthusiastic"
+msgstr "Enthousiaste"
+
+msgid "Plain language (easy to read)"
+msgstr "Langage clair (facile à lire)"
+
+msgid "Creativity"
+msgstr "Créativité"
+
+msgid "0 = very predictable, 10 = very creative."
+msgstr "0 = très prévisible, 10 = très créatif."
+
+msgid "Hashtags in social media posts"
+msgstr "Mots-clics dans les publications sociales"
+
+msgid "Zoom waiting room"
+msgstr "Salle d’attente Zoom"
+
+msgid "Zoom automatic recording"
+msgstr "Enregistrement automatique Zoom"
+
+msgid "Off"
+msgstr "Désactivé"
+
+msgid "In the Zoom cloud"
+msgstr "Dans le nuage Zoom"
+
+msgid "On the host computer"
+msgstr "Sur l’ordinateur de l’hôte"
+
+msgid "Send names and contact details in webhooks"
+msgstr "Envoyer les noms et coordonnées dans les webhooks"
+
+msgid "Off: registrations are sent without name, email or phone (privacy)."
+msgstr ""
+"Désactivé : les inscriptions sont envoyées sans nom, courriel ni téléphone "
+"(confidentialité)."
+
+msgid "requests per minute per key"
+msgstr "requêtes par minute par clé"
+
+msgid "API limit"
+msgstr "Limite de l’API"
+
+msgid "0 = no limit."
+msgstr "0 = aucune limite."
+
+msgid "Legba Event Pro"
+msgstr "Legba Event Pro"
+
+msgid "active"
+msgstr "active"
+
+msgid "license required"
+msgstr "licence requise"
+
+msgid ""
+"Advanced views, tickets with QR codes, check-in, saved events, reviews, "
+"polls, import, AI, Zoom, webhooks and API."
+msgstr ""
+"Vues avancées, billets avec code QR, accueil des participants, favoris, "
+"avis, sondages, importation, IA, Zoom, webhooks et API."
+
+msgid "Main Pro features"
+msgstr "Fonctions Pro principales"
+
+msgid "Card layout"
+msgstr "Disposition des cartes"
+
+msgid "Classic (date box)"
+msgstr "Classique (pastille de date)"
+
+msgid "With image"
+msgstr "Avec image"
+
+msgid "Highlight featured events (large cards)"
+msgstr "Mettre en valeur les événements en vedette (grandes cartes)"
+
+msgid "Design"
+msgstr "Design"
+
+msgid "Use color gradients set on events"
+msgstr "Utiliser les dégradés définis sur les événements"
+
+msgid "Show Font Awesome icons on events and event types"
+msgstr ""
+"Afficher les icônes Font Awesome des événements et des types d'événements"
+
+msgid "Tickets"
+msgstr "Billets"
+
+msgid "Attach a PDF ticket with a QR code to confirmation emails"
+msgstr "Joindre un billet PDF avec code QR aux courriels de confirmation"
+
+msgid ""
+"At the door, open Events → Check-in on a phone or tablet and scan the "
+"tickets. Scanning a ticket with the phone’s own camera also works for "
+"logged-in staff."
+msgstr ""
+"À l’entrée, ouvrez Événements → Accueil sur un téléphone ou une tablette et "
+"balayez les billets. Le balayage d’un billet avec l’appareil photo du "
+"téléphone fonctionne aussi pour le personnel connecté."
+
+msgid "Saved events"
+msgstr "Événements favoris"
+
+msgid "Email members the day before each event they saved"
+msgstr ""
+"Envoyer un courriel aux membres la veille de chaque événement mis en favori"
+
+msgid ""
+"Every event gets a \"Save\" button. Put the shortcode [cevreg_wishlist] on a"
+" page to list the saved events."
+msgstr ""
+"Chaque événement a un bouton « Ajouter aux favoris ». Placez le code court "
+"[cevreg_wishlist] sur une page pour afficher les événements favoris."
+
+msgid "Reviews"
+msgstr "Avis"
+
+msgid "Allow star ratings and reviews once an event has started"
+msgstr ""
+"Permettre les notes (étoiles) et les avis une fois l’événement commencé"
+
+msgid "Approve reviews before they appear (Comments screen)"
+msgstr "Approuver les avis avant leur publication (écran Commentaires)"
+
+msgid "Only people who registered"
+msgstr "Seulement les personnes inscrites"
+
+msgid "Anyone"
+msgstr "Tout le monde"
+
+msgid "Fee to propose an event"
+msgstr "Frais pour proposer un événement"
+
+msgid "Trusted partners do not pay"
+msgstr "Les partenaires de confiance ne paient pas"
+
+msgid ""
+"Empty = free. When set, a proposed event stays a draft until the fee is paid"
+" with your payment methods (PayPal, card or Interac), then goes to review."
+msgstr ""
+"Vide = gratuit. Si un montant est indiqué, l’événement proposé reste en "
+"brouillon jusqu’au paiement des frais par l’un de vos modes de paiement "
+"(PayPal, carte ou Interac), puis passe en révision."
+
+msgid "Slider: seconds per slide"
+msgstr "Diaporama : secondes par diapositive"
+
+msgid "0 = no automatic scrolling"
+msgstr "0 = pas de défilement automatique"
+
+msgid "Map of all events"
+msgstr "Carte de tous les événements"
+
+msgid "free"
+msgstr "gratuit"
+
+msgid "Google Maps API key"
+msgstr "Clé API Google Maps"
+
+msgid ""
+"Google Maps needs a key from console.cloud.google.com (Maps JavaScript API)."
+" Restrict it to your domain. Without a key, OpenStreetMap is used."
+msgstr ""
+"Google Maps exige une clé de console.cloud.google.com (Maps JavaScript API)."
+" Limitez-la à votre domaine. Sans clé, OpenStreetMap est utilisé."
+
+msgid "Legba Event Pro: activate your license to use the Pro features."
+msgstr ""
+"Legba Event Pro : activez votre licence pour utiliser les fonctions Pro."
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "d"
+msgstr "j"
+
+msgid "h"
+msgstr "h"
+
+msgid "min"
+msgstr "min"
+
+msgid "s"
+msgstr "s"
+
+msgid "Thank you for your review!"
+msgstr "Merci pour votre avis !"
+
+msgid "Thank you! Your review will appear after approval."
+msgstr "Merci ! Votre avis sera publié après approbation."
+
+msgid "Please choose a rating and write a few words."
+msgstr "Veuillez choisir une note et écrire quelques mots."
+
+msgid ""
+"Only people registered for this event can leave a review. Use the email "
+"address you registered with."
+msgstr ""
+"Seules les personnes inscrites à cet événement peuvent laisser un avis. "
+"Utilisez l’adresse courriel de votre inscription."
+
+msgid "You have already reviewed this event."
+msgstr "Vous avez déjà donné votre avis sur cet événement."
+
+msgid "Leave a review"
+msgstr "Laisser un avis"
+
+msgid "Your rating"
+msgstr "Votre note"
+
+msgid "Name shown"
+msgstr "Nom affiché"
+
+msgid "Email (not published)"
+msgstr "Courriel (non publié)"
+
+msgid "Your review"
+msgstr "Votre avis"
+
+msgid "Reviews are open to people who registered: use the same email address."
+msgstr ""
+"Les avis sont réservés aux personnes inscrites : utilisez la même adresse "
+"courriel."
+
+msgid "Publish my review"
+msgstr "Publier mon avis"
+
+msgid "New review (%1$d/5): %2$s"
+msgstr "Nouvel avis (%1$d/5) : %2$s"
+
+msgid "Event reviews"
+msgstr "Avis sur l’événement"
+
+msgid ""
+"Publishing an event costs %1$s. You will pay after sending the form; our "
+"team reviews the event once the payment is received."
+msgstr ""
+"La publication d’un événement coûte %1$s. Vous paierez après l’envoi du "
+"formulaire ; notre équipe révisera l’événement dès la réception du paiement."
+
+msgid "Publishing fee"
+msgstr "Frais de publication"
+
+msgid ""
+"Payment received, thank you! Your event was sent to our team for review. You"
+" will get an email when it is published."
+msgstr ""
+"Paiement reçu, merci ! Votre événement a été transmis à notre équipe pour "
+"révision. Vous recevrez un courriel lors de sa publication."
+
+msgid ""
+"The payment was cancelled. Your event is saved: you can pay below whenever "
+"you are ready."
+msgstr ""
+"Le paiement a été annulé. Votre événement est sauvegardé : vous pouvez payer"
+" ci-dessous quand vous serez prêt·e."
+
+msgid ""
+"Instructions were sent by email. Our team will review your event once the "
+"transfer is received."
+msgstr ""
+"Les instructions ont été envoyées par courriel. Notre équipe révisera votre "
+"événement dès la réception du virement."
+
+msgid ""
+"Your event \"%1$s\" is saved. To send it for review, pay the publishing fee "
+"of %2$s."
+msgstr ""
+"Votre événement « %1$s » est sauvegardé. Pour le soumettre à la révision, "
+"payez les frais de publication de %2$s."
+
+msgid "Pay %1$s"
+msgstr "Payer %1$s"
+
+msgid ""
+"Send an Interac e-Transfer of %1$s to %2$s. In the message, write: %3$s."
+msgstr ""
+"Envoyez un virement Interac de %1$s à %2$s. Dans le message, inscrivez : "
+"%3$s."
+
+msgid "Publishing fee – %s"
+msgstr "Frais de publication – %s"
+
+msgid "Publishing fee to pay: %s"
+msgstr "Frais de publication à payer : %s"
+
+msgid "Publishing fee by Interac expected: %s"
+msgstr "Frais de publication par Interac attendus : %s"
+
+msgid "The event stays a draft until the fee is paid."
+msgstr "L’événement reste en brouillon jusqu’au paiement des frais."
+
+msgid "On sale from %1$s"
+msgstr "En vente dès le %1$s"
+
+msgid "Sales ended"
+msgstr "Vente terminée"
+
+msgid "Sold out"
+msgstr "Complet"
+
+msgid "Until %1$s"
+msgstr "Jusqu’au %1$s"
+
+msgid "%1$d left"
+msgstr "%1$d restants"
+
+msgid "Ticket – %s"
+msgstr "Billet – %s"
+
+msgid "This ticket link is not valid."
+msgstr "Ce lien de billet n’est pas valide."
+
+msgid "This registration is not confirmed: no ticket is available."
+msgstr ""
+"Cette inscription n’est pas confirmée : aucun billet n’est disponible."
+
+msgid "Your ticket (code %s) is attached. You can also open it here:"
+msgstr "Votre billet (code %s) est joint. Vous pouvez aussi l’ouvrir ici :"
+
+msgid "Ticket types"
+msgstr "Types de billets"
+
+msgid ""
+"Optional. Offer several ticket types, each with its own price, quantity and "
+"sale period — for example \"Early Bird\" (sales end on a date), \"Regular\" "
+"and \"VIP\". When at least one type exists, it replaces the single price of "
+"the event. Leave the price empty for a free ticket."
+msgstr ""
+"Facultatif. Offrez plusieurs types de billets, chacun avec son prix, sa "
+"quantité et sa période de vente — par exemple « Prévente » (vente jusqu’à "
+"une date), « Régulier » et « VIP ». Dès qu’au moins un type existe, il "
+"remplace le prix unique de l’événement. Laissez le prix vide pour un billet "
+"gratuit."
+
+msgid "E.g. Early Bird"
+msgstr "Ex. : Prévente"
+
+msgid "Quantity"
+msgstr "Quantité"
+
+msgid "Sales start"
+msgstr "Début des ventes"
+
+msgid "Sales end"
+msgstr "Fin des ventes"
+
+msgid "Short description"
+msgstr "Courte description"
+
+msgid "E.g. Front row + cocktail"
+msgstr "Ex. : Première rangée + cocktail"
+
+msgid "Add a ticket type"
+msgstr "Ajouter un type de billet"
+
+msgid "Only administrators can change prices and ticket types."
+msgstr ""
+"Seuls les administrateurs peuvent modifier les prix et les types de billets."
+
+msgid ""
+"Quantity empty = limited only by the event capacity. Dates use the site time"
+" zone."
+msgstr ""
+"Quantité vide = limitée seulement par la capacité de l’événement. Les dates "
+"suivent le fuseau horaire du site."
+
+msgid "Full month grid"
+msgstr "Grille du mois complète"
+
+msgid "Week"
+msgstr "Semaine"
+
+msgid "Year"
+msgstr "Année"
+
+msgid "Slider"
+msgstr "Diaporama"
+
+msgid "Grid"
+msgstr "Grille"
+
+msgid "+%1$d more"
+msgstr "+%1$d autres"
+
+msgid "Map of events"
+msgstr "Carte des événements"
+
+msgid "hours"
+msgstr "heures"
+
+msgid "minutes"
+msgstr "minutes"
+
+msgid "seconds"
+msgstr "secondes"
+
+msgid "It has started!"
+msgstr "C'est commencé !"
+
+msgid "Saved"
+msgstr "Dans mes favoris"
+
+msgid "Save"
+msgstr "Ajouter aux favoris"
+
+msgid "people interested"
+msgstr "personnes intéressées"
+
+msgid "No saved events yet. Use the \"Save\" button on an event to find it here."
+msgstr ""
+"Aucun événement favori pour l’instant. Utilisez le bouton « Ajouter aux "
+"favoris » d’un événement pour le retrouver ici."
+
+msgid "You will get an email reminder the day before each saved event."
+msgstr ""
+"Vous recevrez un rappel par courriel la veille de chaque événement favori."
+
+msgid ""
+"Your list is kept in this browser. Log in to keep it on all your devices and"
+" get email reminders."
+msgstr ""
+"Votre liste est conservée dans ce navigateur. Connectez-vous pour la "
+"retrouver sur tous vos appareils et recevoir des rappels par courriel."
+
+msgid "Reminder: %s is coming up soon"
+msgstr "Rappel : %s approche"
+
+msgid "An event you saved is coming up soon:"
+msgstr "Un événement de vos favoris approche :"
+
+msgid "An event you saved takes place tomorrow:"
+msgstr "Un événement de vos favoris a lieu demain :"
+
+msgid ""
+"You receive this email because you saved this event. Remove it from your "
+"list to stop the reminders."
+msgstr ""
+"Vous recevez ce courriel parce que vous avez ajouté cet événement à vos "
+"favoris. Retirez-le de votre liste pour ne plus recevoir de rappels."
+
+msgctxt "URL slug"
+msgid "events"
+msgstr "evenements"
+
+msgctxt "URL slug"
+msgid "event-location"
+msgstr "lieu"
+
+msgctxt "URL slug"
+msgid "event-organizer"
+msgstr "organisateur"
+
+msgctxt "URL slug"
+msgid "event-type"
+msgstr "type-evenement"
+
+msgid "Reminder sent to %d registrant."
+msgid_plural "Reminder sent to %d registrants."
+msgstr[0] "Rappel envoyé à %d personne inscrite."
+msgstr[1] "Rappel envoyé à %d personnes inscrites."
+
+msgid "%d registration moved from the waitlist and notified."
+msgid_plural "%d registrations moved from the waitlist and notified."
+msgstr[0] "%d inscription transférée depuis la liste d'attente et avisée."
+msgstr[1] "%d inscriptions transférées depuis la liste d'attente et avisées."
+
+msgid "%1$d seat left"
+msgid_plural "%1$d seats left"
+msgstr[0] "%1$d place restante"
+msgstr[1] "%1$d places restantes"
+
+msgid "%1$d person registered"
+msgid_plural "%1$d people registered"
+msgstr[0] "%1$d personne inscrite"
+msgstr[1] "%1$d personnes inscrites"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d jour"
+msgstr[1] "%d jours"
+
+msgid "%d day before"
+msgid_plural "%d days before"
+msgstr[0] "%d jour avant"
+msgstr[1] "%d jours avant"
+
+msgid "%1$d vote"
+msgid_plural "%1$d votes"
+msgstr[0] "%1$d vote"
+msgstr[1] "%1$d votes"
+
+msgid "%d vote so far. Changing the answers resets the results."
+msgid_plural "%d votes so far. Changing the answers resets the results."
+msgstr[0] ""
+"%d vote jusqu’à présent. Modifier les réponses réinitialise les résultats."
+msgstr[1] ""
+"%d votes jusqu’à présent. Modifier les réponses réinitialise les résultats."
+
+msgid "%1$s out of 5 (%2$d review)"
+msgid_plural "%1$s out of 5 (%2$d reviews)"
+msgstr[0] "%1$s sur 5 (%2$d avis)"
+msgstr[1] "%1$s sur 5 (%2$d avis)"
+
+msgid "%1$d star"
+msgid_plural "%1$d stars"
+msgstr[0] "%1$d étoile"
+msgstr[1] "%1$d étoiles"
