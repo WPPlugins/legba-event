@@ -2,10 +2,11 @@
 /**
  * Plugin Name:       Legba Event
  * Description:       Bilingual (French/English) event calendar with month, tiles, schedule and list views, repeating events, locations with OpenStreetMap, organizers, filters, add-to-calendar and registrations with waitlist.
- * Version:           0.7.0
+ * Version:           0.7.1
  * Requires at least: 6.2
  * Requires PHP:      7.4
- * Author:            Pierre Richard Thomas
+ * Author:            Legba Father
+ * Author URI:        https://getlegba.com
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       legba-event
@@ -29,7 +30,7 @@ if ( defined( 'CEVREG_VERSION' ) ) {
 	return;
 }
 
-define( 'CEVREG_VERSION', '0.7.0' );
+define( 'CEVREG_VERSION', '0.7.1' );
 define( 'CEVREG_FILE', __FILE__ );
 define( 'CEVREG_DIR', plugin_dir_path( __FILE__ ) );
 define( 'CEVREG_URL', plugin_dir_url( __FILE__ ) );

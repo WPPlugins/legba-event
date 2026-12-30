@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Legba Event 0.7.0\n"
+"Project-Id-Version: Legba Event 0.7.1\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -3194,3 +3194,6 @@ msgid "%1$d star"
 msgid_plural "%1$d stars"
 msgstr[0] ""
 msgstr[1] ""
+
+msgid "Activate the license"
+msgstr ""

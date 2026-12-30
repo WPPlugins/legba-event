@@ -2,9 +2,9 @@
 Contributors: pierreht
 Tags: events, calendar, registration, rsvp, bilingual
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.7.0
+Stable tag: 0.7.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -119,6 +119,9 @@ Events use the classic screen so dates and repeat rules are always visible. `add
 9. Registrations of an event, with CSV export.
 
 == Changelog ==
+
+= 0.7.1 =
+* The plugin is now published under the name Legba Father (https://getlegba.com). No functional change.
 
 = 0.7.0 =
 * Redesigned settings screen: header with key figures, side navigation with icons, cards, switches, sticky save bar and a live appearance preview.
